@@ -6,16 +6,19 @@ import uuid
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
+
 import requests
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
-# Uses `or` so an empty GitHub Secret safely falls back to your default values
-RAW_TOKEN = (os.getenv("PLEX_TOKEN") or "rXEXyKCsBa855MFDRZzV").strip()
-CLIENT_ID = (os.getenv("PLEX_CLIENT_ID") or "6439juv8dcadgfibnktjsa09").strip()
+# Credentials come from environment variables / GitHub Secrets only.
+# If no token is set (or it is expired), a fresh anonymous token is requested automatically.
+RAW_TOKEN = (os.getenv("PLEX_TOKEN") or "").strip()
+CLIENT_ID = (os.getenv("PLEX_CLIENT_ID") or str(uuid.uuid4())).strip()
 
 PLEX_EPG_BASE = "https://epg.provider.plex.tv"
 PLEX_PLAY_BASE = "https://play.provider.plex.tv"
+PLEX_ANON_URL = "https://clients.plex.tv/api/v2/users/anonymous"
 OUTPUT_FILE = os.path.join(os.getcwd(), "plex_epg.xml")
 DAYS_TO_FETCH = 2
 MAX_WORKERS = 2
@@ -48,7 +51,7 @@ def fetch_anonymous_token():
     headers = base_plex_headers(new_client_id)
     headers["Accept"] = "application/json"
     logging.info("Requesting fresh anonymous Plex Web token...")
-    resp = requests.post("https://plex.tv", headers=headers, timeout=30)
+    resp = requests.post(PLEX_ANON_URL, headers=headers, timeout=30)
     resp.raise_for_status()
     token = resp.json().get("authToken")
     if not token:
@@ -59,7 +62,8 @@ def fetch_anonymous_token():
 def create_session(token, client_id):
     session = requests.Session()
     headers = base_plex_headers(client_id)
-    headers["X-Plex-Token"] = token
+    if token:
+        headers["X-Plex-Token"] = token
     session.headers.update(headers)
     return session
 
@@ -71,12 +75,25 @@ def unix_to_xmltv(ts):
         return None
 
 
+def parse_xml(content):
+    """Parse XML bytes, returning None if the payload is not valid XML."""
+    try:
+        return ET.fromstring(content)
+    except ET.ParseError:
+        return None
+
+
 def get_with_retry(session, url, params=None):
+    resp = None
     for attempt in range(MAX_RETRIES):
         time.sleep(REQUEST_DELAY)
         resp = session.get(url, params=params, timeout=30)
         if resp.status_code == 429:
-            retry_after = int(resp.headers.get("Retry-After", 5 * (attempt + 1)))
+            default_wait = 5 * (attempt + 1)
+            try:
+                retry_after = int(float(resp.headers.get("Retry-After", default_wait)))
+            except (TypeError, ValueError):
+                retry_after = default_wait
             logging.warning(f"Rate limited (429). Sleeping {retry_after}s before retry...")
             time.sleep(retry_after)
             continue
@@ -85,6 +102,7 @@ def get_with_retry(session, url, params=None):
 
 
 def discover_lineup_paths(session):
+    all_paths = ["/lineups/plex/channels"]
     fallback_paths = [
         "/lineups/plex/channels/featured",
         "/lineups/plex/channels?genre=bingeworthy",
@@ -107,35 +125,47 @@ def discover_lineup_paths(session):
     try:
         resp = get_with_retry(session, f"{PLEX_PLAY_BASE}/")
         if resp.status_code == 200 and "GridChannelFilter" in resp.text:
-            root = ET.fromstring(resp.text)
-            paths = []
-            for elem in root.findall(".//*[@key]"):
-                key = elem.get("key", "")
-                if "/lineups/plex/channels" in key and key not in paths:
-                    paths.append(key)
-            if paths:
-                logging.info(f"Discovered {len(paths)} live channel filter endpoints from Plex.")
-                return paths
+            root = parse_xml(resp.content)
+            if root is not None:
+                for elem in root.findall(".//*[@key]"):
+                    key = elem.get("key", "")
+                    if "/lineups/plex/channels" in key and key not in all_paths:
+                        all_paths.append(key)
+                if len(all_paths) > 1:
+                    logging.info(f"Discovered {len(all_paths)} live channel endpoints from Plex.")
+                    return all_paths
     except Exception as exc:
         logging.warning(f"Could not auto-discover filters ({exc}); using built-in genre list.")
 
-    return fallback_paths
+    for path in fallback_paths:
+        if path not in all_paths:
+            all_paths.append(path)
+    return all_paths
 
 
 def fetch_channels(session):
-    logging.info("Fetching Plex Live TV channel lineup across categories...")
+    logging.info("Fetching Plex Live TV channel lineup across master list and categories...")
     paths = discover_lineup_paths(session)
     channels = {}
     last_status = None
 
     for path in paths:
         url = f"{PLEX_EPG_BASE}{path}"
-        resp = get_with_retry(session, url)
+        try:
+            resp = get_with_retry(session, url)
+        except requests.RequestException as exc:
+            logging.warning(f"Request failed for {path}: {exc}")
+            continue
+
         last_status = resp.status_code
         if resp.status_code != 200 or "<Channel" not in resp.text:
             continue
 
-        root = ET.fromstring(resp.text)
+        root = parse_xml(resp.content)
+        if root is None:
+            logging.warning(f"Could not parse response for {path}; skipping.")
+            continue
+
         for ch in root.findall(".//Channel"):
             grid_key = (ch.get("gridKey") or ch.get("id") or ch.get("key", "").split("/")[-1]).strip()
             slug = (ch.get("slug") or grid_key).strip()
@@ -161,7 +191,11 @@ def fetch_channel_date_grid(session, channel_info, date_str):
     if resp.status_code != 200:
         return []
 
-    root = ET.fromstring(resp.text)
+    root = parse_xml(resp.content)
+    if root is None:
+        logging.warning(f"Could not parse grid for {channel_info['name']} ({date_str}); skipping.")
+        return []
+
     programmes = []
 
     for video in root.findall(".//Video"):
@@ -212,49 +246,60 @@ def build_xmltv(channels, all_progs):
 
 def main():
     try:
-        session = create_session(RAW_TOKEN, CLIENT_ID)
-        channels, status = fetch_channels(session)
+        channels, status = {}, None
 
-        # If configured token failed (401/403/empty), automatically grab a fresh guest token and retry
+        if RAW_TOKEN:
+            session = create_session(RAW_TOKEN, CLIENT_ID)
+            channels, status = fetch_channels(session)
+
+        # If no token was configured, or it failed (401/403/empty), grab a fresh guest token and retry
         if not channels:
-            logging.warning(f"Initial token returned 0 channels (HTTP {status}). Falling back to fresh anonymous token...")
-            fresh_token, fresh_cid = fetch_anonymous_token()
-            session = create_session(fresh_token, fresh_cid)
+            logging.warning(f"Configured token returned 0 channels (HTTP {status}). Using fresh guest token...")
+            fresh_token, fresh_client_id = fetch_anonymous_token()
+            session = create_session(fresh_token, fresh_client_id)
             channels, status = fetch_channels(session)
 
         if not channels:
-            raise RuntimeError(f"Still 0 channels after anonymous token fallback (HTTP {status}).")
+            logging.error(f"No channels returned from {PLEX_EPG_BASE} (HTTP {status}).")
+            sys.exit(1)
+
+        logging.info(f"Found {len(channels)} unique channels. Fetching {DAYS_TO_FETCH}-day schedule grid...")
 
         today = datetime.now(timezone.utc).date()
         dates = [(today + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(DAYS_TO_FETCH)]
         tasks = [(ch, d) for ch in channels.values() for d in dates]
-        all_progs = []
 
-        logging.info(f"Fetching EPG schedules ({len(tasks)} requests)...")
+        all_progs = []
+        completed = 0
         with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
             futures = {
-                executor.submit(fetch_channel_date_grid, session, ch, d): (ch["name"], d)
+                executor.submit(fetch_channel_date_grid, session, ch, d): (ch, d)
                 for ch, d in tasks
             }
-            for i, future in enumerate(as_completed(futures), 1):
-                ch_name, d_str = futures[future]
+            for future in as_completed(futures):
+                completed += 1
                 try:
                     all_progs.extend(future.result())
                 except Exception as exc:
-                    logging.warning(f"Failed grid for {ch_name} ({d_str}): {exc}")
-                if i % 50 == 0 or i == len(tasks):
-                    logging.info(f"Progress: {i}/{len(tasks)} channels fetched...")
+                    ch, d = futures[future]
+                    logging.warning(f"Failed grid fetch for {ch['name']} ({d}): {exc}")
+
+                if completed % 100 == 0 or completed == len(tasks):
+                    logging.info(f"Progress: {completed}/{len(tasks)} grid fetches ({len(all_progs)} programmes)")
+
+        if not all_progs:
+            logging.error("Fetched 0 programmes across all channels; aborting write.")
+            sys.exit(1)
 
         tree = build_xmltv(channels, all_progs)
-        ET.indent(tree, space="  ", level=0)
+        ET.indent(tree, space="  ")
+        tree.write(OUTPUT_FILE, encoding="utf-8", xml_declaration=True)
+        logging.info(f"Successfully wrote {OUTPUT_FILE}")
 
-        tmp_file = f"{OUTPUT_FILE}.tmp"
-        tree.write(tmp_file, encoding="UTF-8", xml_declaration=True)
-        os.replace(tmp_file, OUTPUT_FILE)
-        logging.info(f"Successfully updated {OUTPUT_FILE}")
-
+    except SystemExit:
+        raise
     except Exception as e:
-        logging.error(f"Failed: {e}")
+        logging.error(f"Fatal error generating Plex EPG: {e}")
         sys.exit(1)
 
 
