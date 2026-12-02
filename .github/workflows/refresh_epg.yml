@@ -8,9 +8,16 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping runs (e.g. a manual run during a scheduled one)
+concurrency:
+  group: build-epg
+  cancel-in-progress: false
+
 jobs:
   build-epg:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,8 +32,12 @@ jobs:
 
       - name: Run Plex EPG script
         env:
+          # Both are optional. If empty, the script requests a guest token automatically.
           PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
           PLEX_CLIENT_ID: ${{ secrets.PLEX_CLIENT_ID }}
+          # Fail the run (and skip the commit) if fewer channels than this are found.
+          # Adjust after your first successful run.
+          MIN_CHANNELS: "1000"
         run: python generate_epg3new.py
 
       - name: Commit and push updated plex_epg.xml
@@ -34,5 +45,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add plex_epg.xml
-          git diff --staged --quiet || git commit -m "Update plex_epg.xml"
-          git push
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update plex_epg.xml"
+            git pull --rebase
+            git push
+          fi
