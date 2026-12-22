@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add plex_epg.xml
+          git add plex_epg.xml.gz
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
