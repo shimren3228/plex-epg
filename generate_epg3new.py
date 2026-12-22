@@ -16,7 +16,7 @@ CLIENT_ID = (os.getenv("PLEX_CLIENT_ID") or "6439juv8dcadgfibnktjsa09").strip()
 
 PLEX_EPG_BASE = "https://epg.provider.plex.tv"
 PLEX_PLAY_BASE = "https://play.provider.plex.tv"
-OUTPUT_FILE = os.path.join(os.getcwd(), "plex_epg.xml")
+OUTPUT_FILE = os.path.join(os.getcwd(), "plex_epg.xml.gz")
 DAYS_TO_FETCH = 2
 MAX_WORKERS = 2
 REQUEST_DELAY = 0.35
