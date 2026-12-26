@@ -516,6 +516,10 @@
     <display-name>KIRO 7 Seattle</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/12791c07-0433-4874-87a6-3197176e8d48/KIRO_-_Channel_Logo_-_Dark_-_Matthew_Dominguez.png" />
   </channel>
+  <channel id="kgw">
+    <display-name>KGW</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/42a4f0c1-33ff-47fb-8c09-30c4144f7018/KGW_Channel_Logo_Dark_BG_WHite_ColorRDX.png" />
+  </channel>
   <channel id="newsmax2">
     <display-name>Newsmax2</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" />
@@ -572,9 +576,9 @@
     <display-name>CBC News</display-name>
     <icon src="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d300a0c0dd6ffb82aca554ff87e8a364.png" />
   </channel>
-  <channel id="local-now-spokane">
-    <display-name>Local Now Spokane</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/532eca99-49c4-4fe5-b404-cce4a2944264/LN_Spokane_logo_dark.png" />
+  <channel id="local-now-portland">
+    <display-name>Local Now Portland</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/9ba711d4-d2e5-428b-b05a-596d9b707402/LN_Portland_logo_dark.png" />
   </channel>
   <channel id="ufc">
     <display-name>UFC</display-name>
@@ -5368,41 +5372,151 @@
     <desc lang="en">A Collaborative Combat Aircraft, Anduril's AI-powered fighter YFQ-44A has begun flight testing, as General Atomics takes to the sky as well.</desc>
     <icon src="https://metadata-static.plex.tv/f/gracenote/f644f711a4eb239b64715597fcd16206.jpg" />
   </programme>
-  <programme start="20261227040100 +0000" stop="20261227050000 +0000" channel="60-minutes">
+  <programme start="20261227040100 +0000" stop="20261227050200 +0000" channel="60-minutes">
     <title lang="en">60 Minutes</title>
     <sub-title lang="en">Extreme Sports</sub-title>
     <desc lang="en">60 Minutes reports on wingsuits, the fitness program CrossFit, and the American rodeo.</desc>
     <icon src="https://metadata-static.plex.tv/a/gracenote/a4c32ffd031c42a303d5cd1f0e2c8078.jpg" />
   </programme>
-  <programme start="20261227050000 +0000" stop="20261227080000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227050200 +0000" stop="20261227060300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Hostages; Voice of America; Left Behind</sub-title>
+    <desc lang="en">Lesley Stahl dispatches to Israel to interview freed Israeli and American hostages; U.S. government-funded international broadcaster Voice of America's end due to an executive order; cleaning up waste left behind by the Los Angeles wildfires.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
   </programme>
-  <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227060300 +0000" stop="20261227065400 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">45th President Trump</sub-title>
+    <desc lang="en">Reports on 45th President Donald Trump.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
   </programme>
-  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227065400 +0000" stop="20261227070100 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes Overtime</title>
+    <sub-title lang="en">How a French whale made over $80 million on Polymarket betting on Trump's 2024 election win</sub-title>
+    <desc lang="en">Polymarket founder and CEO Shayne Coplan spoke with 60 Minutes Overtime about an anonymous Frenchman who made over $80 million betting on President Trump to win the 2024 presidential election.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f644f711a4eb239b64715597fcd16206.jpg" />
   </programme>
-  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227070100 +0000" stop="20261227080400 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Healthcare</sub-title>
+    <desc lang="en">60 Minutes reports on the American healthcare system.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
   </programme>
-  <programme start="20261227200000 +0000" stop="20261227230000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227080400 +0000" stop="20261227090200 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Hostages; Voice of America; Left Behind</sub-title>
+    <desc lang="en">Lesley Stahl dispatches to Israel to interview freed Israeli and American hostages; U.S. government-funded international broadcaster Voice of America's end due to an executive order; cleaning up waste left behind by the Los Angeles wildfires.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228020000 +0000" channel="60-minutes">
-    <title lang="en">To Be Announced</title>
-    <desc lang="en">Programming to be announced.</desc>
-    <icon src="https://metadata-static.plex.tv/9/gracenote/99746e3fa4a3c913cb75589a82f3650b.jpg" />
+  <programme start="20261227090200 +0000" stop="20261227100100 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Obama's Inner Circle</sub-title>
+    <desc lang="en">60 Minutes interviews former President Barack Obama's most trusted advisors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227100100 +0000" stop="20261227110200 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Zelenskyy; Greenland; Banana Ball</sub-title>
+    <desc lang="en">Ukrainian President Volodymyr Zelenskyy; the rich history and breathtaking landscapes of Greenland; the dancing, back-flipping, lip-syncing almost-baseball team, the Savannah Bananas.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227110200 +0000" stop="20261227120400 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Jail and Corrections</sub-title>
+    <desc lang="en">Report on inmates and correctional facilities.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227120400 +0000" stop="20261227130300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">WWII</sub-title>
+    <desc lang="en">60 Minutes reports on a secret U.S. intelligence unit from World War II and the Channel Islands.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227130300 +0000" stop="20261227140200 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Generally Recognized as Safe; Youngest Survivors</sub-title>
+    <desc lang="en">A decades-old government classification for substances in food and why some are calling for change; the miraculous story of three pregnant women, and their babies, who survived notorious Nazi slave labor and concentration camps.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227140200 +0000" stop="20261227145300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Rural Resources</sub-title>
+    <desc lang="en">60 Minutes reports from Montana on the bipartisan fight to preserve the state's public lands, reports on a group of farmers in Iowa who have invested their life savings to build a factory that turns corn into ethanol, and.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227145300 +0000" stop="20261227150400 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes Overtime</title>
+    <desc lang="en">A patchwork of state licensing rules prevents medical volunteers from reaching more patients in need through RAM.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f644f711a4eb239b64715597fcd16206.jpg" />
+  </programme>
+  <programme start="20261227150400 +0000" stop="20261227155400 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Season 59: December 20, 2026</sub-title>
+    <desc lang="en">60 Minutes speaks with FDA Commissioner Dr. Marty Makary in his first television interview since resigning, reports on Singapore's position in the AI arms race between the US and China and profiles singer-songwriter Olivia Rodrigo.</desc>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a4c32ffd031c42a303d5cd1f0e2c8078.jpg" />
+  </programme>
+  <programme start="20261227155400 +0000" stop="20261227160500 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">OTShort_OliviaRodrigo</sub-title>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a4c32ffd031c42a303d5cd1f0e2c8078.jpg" />
+  </programme>
+  <programme start="20261227160500 +0000" stop="20261227170200 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Wildlife</sub-title>
+    <desc lang="en">Reports on wildlife.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227170200 +0000" stop="20261227180300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <desc lang="en">The oldest and most-watched newsmagazine on television gets the real story on America's most prevalent issues. CBS News correspondents contribute segments to each hourlong episode. Topics range from hard news coverage to politics, lifestyle, pop culture, business, health, and science. The correspondents and contributors include Lesley Stahl, Bill Whitaker, Jon Wertheim and Norah O'Donnell .</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227180300 +0000" stop="20261227190200 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">This Ancient Atrocity; Lithium Valley; James Nachtwey</sub-title>
+    <desc lang="en">A Nebraska middle school's concerns about the safety of its students leads to one of the largest investigations into illegal child labor in the U.S.; the race to develop domestic sources of lithium; photographer James Nachtwey.</desc>
+    <icon src="https://metadata-static.plex.tv/8/gracenote/82c11e33923bb273ddc395b8d6a8483b.jpg" />
+  </programme>
+  <programme start="20261227190200 +0000" stop="20261227195300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Authors</sub-title>
+    <desc lang="en">60 Minutes profiles authors Malcolm Gladwell and Mohamedou Slahi, a former detainee at Guantánamo Bay prison.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227195300 +0000" stop="20261227200300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes Overtime</title>
+    <desc lang="en">Food writer Michael Pollan, who has written about the health risks of highly processed foods for decades, shared his advice for eating healthier and avoiding ultraprocessed foods with 60 Minutes correspondent Bill Whitaker.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f644f711a4eb239b64715597fcd16206.jpg" />
+  </programme>
+  <programme start="20261227200300 +0000" stop="20261227210500 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Betting on War; The Looting of Cambodia</sub-title>
+    <desc lang="en">The phenomenon of betting on war and the creation of a whole new category of insider trading; the theft of thousands of sacred stone, bronze and gold artifacts from religious sites across Cambodia.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261227220100 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Islands</sub-title>
+    <desc lang="en">60 Minutes reports on the Japanese invasion of the island of Attu during World War II, the statues of Easter Island, and flooding in Venice, Italy.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227220100 +0000" stop="20261227230000 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Priests</sub-title>
+    <desc lang="en">60 Minutes reports on the 1989 murders of five Jesuit priests and two staff members in El Salvador, investigates the death of Father John Kaiser, an American priest in Kenya, and reports in the impact of the Catholic.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09cbe8442aa9cc38f18c2bf4f70e3077.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227235300 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">December 13, 2026</sub-title>
+    <desc lang="en">60 Minutes profiles Anthropic CEO Dario Amodei, reports on cocaine distribution from Ecuador, and speaks with the Louvre Museum's new leader after thieves stole $100 million in French crown jewels last fall.</desc>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a4c32ffd031c42a303d5cd1f0e2c8078.jpg" />
+  </programme>
+  <programme start="20261227235300 +0000" stop="20261228000100 +0000" channel="60-minutes">
+    <title lang="en">60 Minutes</title>
+    <sub-title lang="en">Overtime: Google DeepMind CEO demonstrates Genie 2, world-building AI model that could train robots</sub-title>
+    <desc lang="en">Google DeepMind CEO DemisHassabis showed 60 Minutes Overtime Genie 2, an AI model that generates 3D interactive environments, which could be used to train robots in the not-so-distant future.</desc>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a4c32ffd031c42a303d5cd1f0e2c8078.jpg" />
   </programme>
   <programme start="20261225234918 +0000" stop="20261226001543 +0000" channel="80s-sitcom-flashback">
     <title lang="en">Three's Company</title>
@@ -117283,6 +117397,462 @@
     <desc lang="en">Don’t crack a rib laughing at this episode! An allergic man makes the biggest decision of his life: smooth or crunchy peanut butter? A routine traffic stop becomes a not-so-sexy car wash and Jesus tries to take a taxi… with his wooden cross!</desc>
     <icon src="https://partner-upload-assets.wurl.com/distributions_juste_pour_rire_inc/GAGW20_EP03_304_1920x1080.jpg" />
   </programme>
+  <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="kgw">
+    <title lang="en">California’s Winter Bucket List</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Join ABC10’s John Bartell on the Backroads for “California’s Winter Bucket List,” featuring holiday lights, festive towns, and snowy adventures for the whole family.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KXTV/images/bf52844e-6734-429b-85f1-4b9c73fd2910/20261216T013457/bf52844e-6734-429b-85f1-4b9c73fd2910.jpg" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="kgw">
+    <title lang="en">Let's Get Out There 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">In a special edition of Let's Get Out There, KGW photojournalist Jon Goodwin shares some of his favorite outdoor trips across the Pacific Northwest.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/bf793d98-7a3d-4fc1-858f-c86562093139/20251220T022007/bf793d98-7a3d-4fc1-858f-c86562093139.jpg" />
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="kgw">
+    <title lang="en">KGW News at 5 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/cefec45e-4651-47b7-862a-0ddd145b82e0/cefec45e-4651-47b7-862a-0ddd145b82e0.jpg" />
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="kgw">
+    <title lang="en">KGW 8 Investigates: Beyond the Headlines 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">KGW investigates e-scooter safety, an addiction treatment center "dumping" people on the streets, and fraudsters registering fake businesses to exploit homeowners.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/aaee4a66-97e8-4533-8a8d-da1eec06a4c0/20250409T212452/aaee4a66-97e8-4533-8a8d-da1eec06a4c0.jpg" />
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="kgw">
+    <title lang="en">New Marion County DA Brendan Murphy discusses priorities for his term</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Murphy said he wants his office to focus even more on families and children, engage with marginalized communities and address a rise in juvenile violent crime.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d27bc75f-91c8-4971-8a03-7905a8849de9/20261217T234008/d27bc75f-91c8-4971-8a03-7905a8849de9.jpg" />
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226032747 +0000" channel="kgw">
+    <title lang="en">The Good Stuff 2026 Special | Inspiring people and stories</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Stories highlighting the positive impact that good businesses and programs have had on Portland and in other communities across Oregon.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/a6c6be35-99c4-422a-816a-5fbbd3d44b0c/a6c6be35-99c4-422a-816a-5fbbd3d44b0c.jpg" />
+  </programme>
+  <programme start="20261226032747 +0000" stop="20261226040000 +0000" channel="kgw">
+    <title lang="en">The Good Stuff 2026 Special | Good businesses and programs</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Stories highlighting the positive impact that good businesses and programs have had on Portland and in other communities across Oregon.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/a6c6be35-99c4-422a-816a-5fbbd3d44b0c/a6c6be35-99c4-422a-816a-5fbbd3d44b0c.jpg" />
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226042806 +0000" channel="kgw">
+    <title lang="en">KGW News at 5 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/cefec45e-4651-47b7-862a-0ddd145b82e0/cefec45e-4651-47b7-862a-0ddd145b82e0.jpg" />
+  </programme>
+  <programme start="20261226042806 +0000" stop="20261226050000 +0000" channel="kgw">
+    <title lang="en">KGW News at 5 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/cefec45e-4651-47b7-862a-0ddd145b82e0/cefec45e-4651-47b7-862a-0ddd145b82e0.jpg" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="kgw">
+    <title lang="en">KGW News at 5 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/cefec45e-4651-47b7-862a-0ddd145b82e0/cefec45e-4651-47b7-862a-0ddd145b82e0.jpg" />
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="kgw">
+    <title lang="en">The Heart of America: Holiday Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Celebrate the holidays with Sean Martinelli as Heart of America revisits inspiring stories of hope, resilience and kindness from across the country.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/b993e701-8de7-4650-9d19-a245918e1848/20261217T215905/b993e701-8de7-4650-9d19-a245918e1848.jpg" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="kgw">
+    <title lang="en">KGW News at 5 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/cefec45e-4651-47b7-862a-0ddd145b82e0/cefec45e-4651-47b7-862a-0ddd145b82e0.jpg" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226065936 +0000" channel="kgw">
+    <title lang="en">KGW 8 Investigates: Beyond the Headlines 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">KGW investigates e-scooter safety, an addiction treatment center "dumping" people on the streets, and fraudsters registering fake businesses to exploit homeowners.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/aaee4a66-97e8-4533-8a8d-da1eec06a4c0/20250409T212452/aaee4a66-97e8-4533-8a8d-da1eec06a4c0.jpg" />
+  </programme>
+  <programme start="20261226065936 +0000" stop="20261226073201 +0000" channel="kgw">
+    <title lang="en">KGW News at 11</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/fe797af5-2865-4dbe-9000-c4942582f2d9/fe797af5-2865-4dbe-9000-c4942582f2d9.jpg" />
+  </programme>
+  <programme start="20261226073201 +0000" stop="20261226080726 +0000" channel="kgw">
+    <title lang="en">KGW News at 11</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/fe797af5-2865-4dbe-9000-c4942582f2d9/fe797af5-2865-4dbe-9000-c4942582f2d9.jpg" />
+  </programme>
+  <programme start="20261226080726 +0000" stop="20261226083951 +0000" channel="kgw">
+    <title lang="en">KGW News at 11</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/fe797af5-2865-4dbe-9000-c4942582f2d9/fe797af5-2865-4dbe-9000-c4942582f2d9.jpg" />
+  </programme>
+  <programme start="20261226083951 +0000" stop="20261226090000 +0000" channel="kgw">
+    <title lang="en">Flu cases surging ahead of holidays | In The News Now</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Flu season is intensifying across the country, with more than half of the states reporting high levels of viral activity.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c70f0d7e-62c9-4936-a5ad-30c220d3ab0a/c70f0d7e-62c9-4936-a5ad-30c220d3ab0a.jpg" />
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="kgw">
+    <title lang="en">Finally Caught - Episode 224 - Poltorak</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">On Halloween night, Erik Poltorak opened his door, unaware of what waited. What follows leaves detectives struggling to unravel a carefully and coldly laid plan.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/f399bf89-8a1a-457d-a799-c65e8ddb9247/f399bf89-8a1a-457d-a799-c65e8ddb9247.jpg" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="kgw">
+    <title lang="en">Pizza, betrayal and murder in Ohio | Killer Cases</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The murder of Ashley Biggs, a young Ohio mom, unfolds in a chilling tale of jealousy, betrayal, and revenge, revealing shocking events surrounding her death.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/c2fc84d7-f09c-40b7-ad3e-11e424ea46fe/c2fc84d7-f09c-40b7-ad3e-11e424ea46fe.jpg" />
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="kgw">
+    <title lang="en">The FBI Files - Episode 307 - Dishonored</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Captain Shirley Russell reaches a historic rank in the Marines, then vanishes. Her colleagues refuse to believe she went AWOL. Is she even still alive?</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/e6c8e932-d052-420b-8f72-51cfb1ab6692/e6c8e932-d052-420b-8f72-51cfb1ab6692.jpg" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226125701 +0000" channel="kgw">
+    <title lang="en">Murder USA - Episode 126 - Cahill</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The murder of Mary-Rita Yates sparks a decades-long pursuit of Daniel Cahill, whose repeated escapes from custody fuel one of Arizona’s most notorious manhunts.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/d98f8fd1-c289-4c2e-8881-1c98bef93824/d98f8fd1-c289-4c2e-8881-1c98bef93824.jpg" />
+  </programme>
+  <programme start="20261226125701 +0000" stop="20261226132926 +0000" channel="kgw">
+    <title lang="en">KGW News at 11</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/fe797af5-2865-4dbe-9000-c4942582f2d9/fe797af5-2865-4dbe-9000-c4942582f2d9.jpg" />
+  </programme>
+  <programme start="20261226132926 +0000" stop="20261226140004 +0000" channel="kgw">
+    <title lang="en">KGW News at 11</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/fe797af5-2865-4dbe-9000-c4942582f2d9/fe797af5-2865-4dbe-9000-c4942582f2d9.jpg" />
+  </programme>
+  <programme start="20261226140004 +0000" stop="20261226150004 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 6am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226150004 +0000" stop="20261226160004 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226160004 +0000" stop="20261226170000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 8am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 8am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 8am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Saturday at 8am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226210000 +0000" channel="kgw">
+    <title lang="en">New Marion County DA Brendan Murphy discusses priorities for his term</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Murphy said he wants his office to focus even more on families and children, engage with marginalized communities and address a rise in juvenile violent crime.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d27bc75f-91c8-4971-8a03-7905a8849de9/20261217T234008/d27bc75f-91c8-4971-8a03-7905a8849de9.jpg" />
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="kgw">
+    <title lang="en">Tech Today: Electric Bikes and Scooters</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Explore the growing popularity of electric bikes and scooters, the safety concerns riders and parents should know, and what can be done to make them safer.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/bebbdcd9-be11-4460-a166-e3fe7d1a04bf/20261214T191528/bebbdcd9-be11-4460-a166-e3fe7d1a04bf.jpg" />
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261226220000 +0000" channel="kgw">
+    <title lang="en">In The Atmosphere | Winter preparations, El Niño &amp; an eye on the sky</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">In The Atmosphere takes you beyond the daily forecast and into the fascinating world of weather and science.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/b6d243dd-5182-468c-a4cb-a092d7f9cdfe/20260604T230100/b6d243dd-5182-468c-a4cb-a092d7f9cdfe.jpg" />
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261226223000 +0000" channel="kgw">
+    <title lang="en">Winter Travel Hacks</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A guide to winter travel hacks to save you time and money.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/a9aab4ab-cc41-442c-8130-19823f9c4089/20261130T194626/a9aab4ab-cc41-442c-8130-19823f9c4089.jpg" />
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="kgw">
+    <title lang="en">Let's Get Out There 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">In a special edition of Let's Get Out There, KGW photojournalist Jon Goodwin shares some of his favorite outdoor trips across the Pacific Northwest.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/bf793d98-7a3d-4fc1-858f-c86562093139/20251220T022007/bf793d98-7a3d-4fc1-858f-c86562093139.jpg" />
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="kgw">
+    <title lang="en">Heart Threads | Uplifting Stories of 2026</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A collection of uplifting stories of 2026.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/a30c70de-d584-4df4-9110-0621aeadaa40/20261204T192802/a30c70de-d584-4df4-9110-0621aeadaa40.jpg" />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="kgw">
+    <title lang="en">Pacific Storyland 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">From a high school chess team, to an elementary school student's playground fundraiser, KGW reporter Katherine Cook shares stories from inspiring people</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b2c1102d-af3e-496e-81c8-8cdf91d037f2/b2c1102d-af3e-496e-81c8-8cdf91d037f2.jpg" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010004 +0000" channel="kgw">
+    <title lang="en">Oregon Sports Hall of Fame 2026 inductees</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">From a soccer superstar and an Olympic fencer, to an entire baseball team, meet the new Oregon Sports Hall of Fame inductees.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/baad1a7d-a211-4bb9-b14f-e5cbc464343c/20261211T012615/baad1a7d-a211-4bb9-b14f-e5cbc464343c.jpg" />
+  </programme>
+  <programme start="20261227010004 +0000" stop="20261227013004 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 5pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/f63f2293-f14b-4453-901d-e5d7c8fb8f75/f63f2293-f14b-4453-901d-e5d7c8fb8f75.jpg" />
+  </programme>
+  <programme start="20261227013004 +0000" stop="20261227020000 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 5:30pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Important local news and weather from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/f63f2293-f14b-4453-901d-e5d7c8fb8f75/f63f2293-f14b-4453-901d-e5d7c8fb8f75.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="kgw">
+    <title lang="en">New Marion County DA Brendan Murphy discusses priorities for his term</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Murphy said he wants his office to focus even more on families and children, engage with marginalized communities and address a rise in juvenile violent crime.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d27bc75f-91c8-4971-8a03-7905a8849de9/20261217T234008/d27bc75f-91c8-4971-8a03-7905a8849de9.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="kgw">
+    <title lang="en">The truth about the JonBenét Ramsey murder</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">JonBenét Ramsey was found dead on Dec. 26, 1996, in her Boulder home. In the 30 years since the murder, the case is no closer to being solved.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KUSA/images/e1d31879-7d6c-4c06-ae2b-6ff1fc05875d/20261223T172453/e1d31879-7d6c-4c06-ae2b-6ff1fc05875d.jpg" />
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="kgw">
+    <title lang="en">Tracking El Niño | Environment Northwest</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Our Environment Northwest team looks at the potentially record-breaking El Niño building in the Pacific Ocean and what it could mean for this winter and beyond.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KTVB/images/5dcb289c-d1f4-4fc3-ba83-53f87e91e798/20261204T213646/5dcb289c-d1f4-4fc3-ba83-53f87e91e798.jpg" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="kgw">
+    <title lang="en">The Good Stuff 2026 Special | Inspiring people and stories</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Stories highlighting the positive impact that good businesses and programs have had on Portland and in other communities across Oregon.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/a6c6be35-99c4-422a-816a-5fbbd3d44b0c/a6c6be35-99c4-422a-816a-5fbbd3d44b0c.jpg" />
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="kgw">
+    <title lang="en">The Good Stuff 2026 Special | Good businesses</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Stories highlighting the positive impact that good businesses and programs have had on Portland and in other communities across Oregon.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/a6c6be35-99c4-422a-816a-5fbbd3d44b0c/a6c6be35-99c4-422a-816a-5fbbd3d44b0c.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="kgw">
+    <title lang="en">The Good Stuff 2026 Special | Inspiring people and stories</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Stories highlighting the positive impact that good businesses and programs have had on Portland and in other communities across Oregon.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/a6c6be35-99c4-422a-816a-5fbbd3d44b0c/a6c6be35-99c4-422a-816a-5fbbd3d44b0c.jpg" />
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="kgw">
+    <title lang="en">The Heart of America: Holiday Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Celebrate the holidays with Sean Martinelli as Heart of America revisits inspiring stories of hope, resilience and kindness from across the country.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/b993e701-8de7-4650-9d19-a245918e1848/20261217T215905/b993e701-8de7-4650-9d19-a245918e1848.jpg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="kgw">
+    <title lang="en">KGW 8 Investigates: Beyond the Headlines 2026 Special</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">KGW investigates e-scooter safety, an addiction treatment center "dumping" people on the streets, and fraudsters registering fake businesses to exploit homeowners.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/aaee4a66-97e8-4533-8a8d-da1eec06a4c0/20250409T212452/aaee4a66-97e8-4533-8a8d-da1eec06a4c0.jpg" />
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227065934 +0000" channel="kgw">
+    <title lang="en">New Marion County DA Brendan Murphy discusses priorities for his term</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Murphy said he wants his office to focus even more on families and children, engage with marginalized communities and address a rise in juvenile violent crime.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d27bc75f-91c8-4971-8a03-7905a8849de9/20261217T234008/d27bc75f-91c8-4971-8a03-7905a8849de9.jpg" />
+  </programme>
+  <programme start="20261227065934 +0000" stop="20261227072855 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227072855 +0000" stop="20261227075816 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227075816 +0000" stop="20261227082737 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227082737 +0000" stop="20261227090000 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="kgw">
+    <title lang="en">Finally Caught - Episode 225 - Corbin</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Two women, Dolly Hearn and Jennifer Corbin, both died mysteriously. When a chilling link emerges between their deaths, investigators take a much closer look.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/f399bf89-8a1a-457d-a799-c65e8ddb9247/f399bf89-8a1a-457d-a799-c65e8ddb9247.jpg" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="kgw">
+    <title lang="en">Webcam obsession and a Florida family's execution-style murders | Killer Cases</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Grant Amato's obsession with a webcam model led him to steal large sums of money from his family. When his family is killed execution-style, suspicion turned to him.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/c2fc84d7-f09c-40b7-ad3e-11e424ea46fe/c2fc84d7-f09c-40b7-ad3e-11e424ea46fe.jpg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="kgw">
+    <title lang="en">The FBI Files - Episode 308 - Millionaire Murder</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A businessman travels to Florida for one last deal before retirement, and never returns. Those closest to him become suspects, and the conventional rules don't apply</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/e6c8e932-d052-420b-8f72-51cfb1ab6692/e6c8e932-d052-420b-8f72-51cfb1ab6692.jpg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227125701 +0000" channel="kgw">
+    <title lang="en">Murder USA - Episode 127 - Bogdanov</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Teenager Nikki Kuhnhausen disappears after meeting a man online. Detectives uncover a shocking act of violence driven by prejudice and deception.</desc>
+    <icon src="https://assets.tegnaone.com/assets/WUSA/images/d98f8fd1-c289-4c2e-8881-1c98bef93824/d98f8fd1-c289-4c2e-8881-1c98bef93824.jpg" />
+  </programme>
+  <programme start="20261227125701 +0000" stop="20261227132622 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227132622 +0000" stop="20261227140004 +0000" channel="kgw">
+    <title lang="en">KGW News Saturday at 11pm</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The last word on today's news and tomorrow's weather.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba/d8a8276d-4a8e-49bd-a7e7-8f2a5bc853ba.jpg" />
+  </programme>
+  <programme start="20261227140004 +0000" stop="20261227150004 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 6am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227150004 +0000" stop="20261227160000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="kgw">
+    <title lang="en">KGW Sunrise Sunday at 7am</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">News and weather to start your weekend from KGW.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/b6615e57-e4da-474f-9bc3-788c51a42cf2/b6615e57-e4da-474f-9bc3-788c51a42cf2.jpg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="kgw">
+    <title lang="en">New Marion County DA Brendan Murphy discusses priorities for his term</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Murphy said he wants his office to focus even more on families and children, engage with marginalized communities and address a rise in juvenile violent crime.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/d27bc75f-91c8-4971-8a03-7905a8849de9/20261217T234008/d27bc75f-91c8-4971-8a03-7905a8849de9.jpg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="kgw">
+    <title lang="en">In The Atmosphere | Winter preparations, El Niño &amp; an eye on the sky</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">In The Atmosphere takes you beyond the daily forecast and into the fascinating world of weather and science.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/b6d243dd-5182-468c-a4cb-a092d7f9cdfe/20260604T230100/b6d243dd-5182-468c-a4cb-a092d7f9cdfe.jpg" />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="kgw">
+    <title lang="en">Winter Travel Hacks</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A guide to winter travel hacks to save you time and money.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/a9aab4ab-cc41-442c-8130-19823f9c4089/20261130T194626/a9aab4ab-cc41-442c-8130-19823f9c4089.jpg" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="kgw">
+    <title lang="en">Tech Today: Electric Bikes and Scooters</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Explore the growing popularity of electric bikes and scooters, the safety concerns riders and parents should know, and what can be done to make them safer.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/bebbdcd9-be11-4460-a166-e3fe7d1a04bf/20261214T191528/bebbdcd9-be11-4460-a166-e3fe7d1a04bf.jpg" />
+  </programme>
+  <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="kgw">
+    <title lang="en">Oregon Sports Hall of Fame 2026 inductees</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">From a soccer superstar and an Olympic fencer, to an entire baseball team, meet the new Oregon Sports Hall of Fame inductees.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KGW/images/baad1a7d-a211-4bb9-b14f-e5cbc464343c/20261211T012615/baad1a7d-a211-4bb9-b14f-e5cbc464343c.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="kgw">
+    <title lang="en">In The News This Week</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Continuous local news, weather and breaking coverage from KGW in Portland, OR.</desc>
+    <icon src="https://assets.tegnaone.com/assets/CCT/images/c46a68db-49a0-4465-83b7-3e8e053bb25a/20261223T185342/c46a68db-49a0-4465-83b7-3e8e053bb25a.jpg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="kgw">
+    <title lang="en">California’s Winter Bucket List</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Join ABC10’s John Bartell on the Backroads for “California’s Winter Bucket List,” featuring holiday lights, festive towns, and snowy adventures for the whole family.</desc>
+    <icon src="https://assets.tegnaone.com/assets/KXTV/images/bf52844e-6734-429b-85f1-4b9c73fd2910/20261216T013457/bf52844e-6734-429b-85f1-4b9c73fd2910.jpg" />
+  </programme>
   <programme start="20261225232814 +0000" stop="20261226011823 +0000" channel="kidsflix">
     <title lang="en">Boonie Bears : The Big Shrink</title>
     <desc lang="en">After purchasing a mysterious shrink ray machine, Vick accidentally shrinks Briar, Bramble, and himself. The tiny team must put aside their differences and embark on one big journey to restore their size and their friendship.</desc>
@@ -122478,195 +123048,195 @@
     <desc lang="en">A stepmother decides to make her troublesome stepson disappear.</desc>
     <icon src="https://metadata-static.plex.tv/0/gracenote/06522c1a80cc1bfcec16d017b720a440.jpg" />
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="local-now-spokane">
+  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Evening</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Evening_vertical.jpg" />
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="local-now-spokane">
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="local-now-spokane">
+  <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="local-now-portland">
     <title lang="en">Tonight's Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TonightsTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="local-now-spokane">
+  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="local-now-spokane">
+  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Tonight</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Tonight_vertical.jpg" />
   </programme>
-  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="local-now-spokane">
+  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="local-now-spokane">
+  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="local-now-spokane">
+  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="local-now-spokane">
+  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="local-now-spokane">
+  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="local-now-spokane">
+  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="local-now-portland">
     <title lang="en">Local Now AM</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
   </programme>
-  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="local-now-spokane">
+  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="local-now-portland">
     <title lang="en">Wake Up with Local Now</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_WakeUpWithLocalNow_vertical.jpg" />
   </programme>
-  <programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="local-now-spokane">
+  <programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="local-now-spokane">
+  <programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="local-now-portland">
     <title lang="en">Local Now AM</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
   </programme>
-  <programme start="20261226140000 +0000" stop="20261226150000 +0000" channel="local-now-spokane">
+  <programme start="20261226140000 +0000" stop="20261226150000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261226150000 +0000" stop="20261226160000 +0000" channel="local-now-spokane">
+  <programme start="20261226150000 +0000" stop="20261226160000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="local-now-spokane">
+  <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="local-now-spokane">
+  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="local-now-spokane">
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="local-now-spokane">
+  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Midday</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Midday_vertical.jpg" />
   </programme>
-  <programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="local-now-spokane">
+  <programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="local-now-spokane">
+  <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="local-now-spokane">
+  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="local-now-spokane">
+  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="local-now-spokane">
+  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Evening</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Evening_vertical.jpg" />
   </programme>
-  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="local-now-spokane">
+  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="local-now-spokane">
+  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="local-now-portland">
     <title lang="en">Tonight's Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TonightsTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="local-now-spokane">
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="local-now-spokane">
+  <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Tonight</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Tonight_vertical.jpg" />
   </programme>
-  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="local-now-spokane">
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="local-now-spokane">
+  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="local-now-spokane">
+  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="local-now-spokane">
+  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="local-now-spokane">
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="local-now-spokane">
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="local-now-portland">
     <title lang="en">Local Now AM</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
   </programme>
-  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="local-now-spokane">
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="local-now-portland">
     <title lang="en">Wake Up with Local Now</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_WakeUpWithLocalNow_vertical.jpg" />
   </programme>
-  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="local-now-spokane">
+  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="local-now-spokane">
+  <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="local-now-portland">
     <title lang="en">Local Now AM</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
   </programme>
-  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="local-now-spokane">
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="local-now-spokane">
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="local-now-spokane">
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="local-now-spokane">
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="local-now-spokane">
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="local-now-spokane">
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="local-now-portland">
     <title lang="en">Local Now Midday</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Midday_vertical.jpg" />
   </programme>
-  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="local-now-spokane">
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
-  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="local-now-spokane">
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="local-now-portland">
     <title lang="en">Your News &amp; Weather</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
   </programme>
-  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="local-now-spokane">
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="local-now-portland">
     <title lang="en">Local Now News</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="local-now-spokane">
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="local-now-portland">
     <title lang="en">Today’s Top Stories</title>
     <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
   </programme>
