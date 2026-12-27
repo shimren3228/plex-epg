@@ -512,6 +512,14 @@
     <display-name>BBC News (North America)</display-name>
     <icon src="https://provider-static.plex.tv/9/epg/channels/logos/gracenote/9ab8e371398307f455d0ca348f835792.png" />
   </channel>
+  <channel id="cbs-news-chicago">
+    <display-name>CBS News Chicago</display-name>
+    <icon src="https://provider-static.plex.tv/5/epg/channels/logos/gracenote/5b6828bde28860f514f637d047306fd2.png" />
+  </channel>
+  <channel id="nbc-5-chicago-news">
+    <display-name>NBC 5 Chicago News</display-name>
+    <icon src="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1a1c8c305d7a24af923246770eab7da9.png" />
+  </channel>
   <channel id="newsmax2">
     <display-name>Newsmax2</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" />
@@ -567,6 +575,14 @@
   <channel id="cbc-news-international">
     <display-name>CBC News</display-name>
     <icon src="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d300a0c0dd6ffb82aca554ff87e8a364.png" />
+  </channel>
+  <channel id="very-milwaukee-by-wisn-12">
+    <display-name>Very Milwaukee by WISN 12</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/f63d2e9f-ebee-4b25-9e72-11e257e61011/WISN_milwaukee_logo.png" />
+  </channel>
+  <channel id="local-now-chicago">
+    <display-name>Local Now Chicago</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/057c8437-e60d-42de-9c6d-f93399995d78/LN_Chicago_logo_dark.png" />
   </channel>
   <channel id="ufc">
     <display-name>UFC</display-name>
@@ -39217,6 +39233,269 @@
     <title lang="en">CBS News Latest Headlines</title>
     <desc lang="en">The latest headlines and top stories from CBS News.</desc>
     <icon src="https://metadata-static.plex.tv/c/gracenote/cd27ec8d5dcc63c01e22f1757f3f3997.jpg" />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Weekends 10 PM</title>
+    <icon src="https://metadata-static.plex.tv/4/gracenote/4bc53669819cb19116f8850045ca7d11.jpg" />
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Sunday 5am</title>
+    <desc lang="en">Live.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/fbedf0817ad00de0fb36af338c4f9bc0.jpg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Sunday 6am</title>
+    <desc lang="en">Live.</desc>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/6c0eced921ccb5d0c44128c4986d1979.jpg" />
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Sunday at 7AM</title>
+    <desc lang="en">Live Newscast Simulcast.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/0b89bb1019e7f2d41fe40497cbf1dfa9.jpg" />
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Sunday 5:30pm</title>
+    <desc lang="en">Stay informed with the breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/691c850255eea301e69c13ffbe345d17.jpg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago Weekends 10 PM</title>
+    <icon src="https://metadata-static.plex.tv/4/gracenote/4bc53669819cb19116f8850045ca7d11.jpg" />
+  </programme>
+  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9143a5a317056406a1df07acbd36d55f.jpg" />
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 5am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e72cbc7aa92293734127ea936b31bc0f.jpg" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 6am</title>
+    <desc lang="en">Live.</desc>
+    <icon src="https://metadata-static.plex.tv/3/gracenote/3f4975a35b66233ac00b4d65ccfb37fd.jpg" />
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 7am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/09510e17aacab5cd10fad2240301a992.jpg" />
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 8am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/fae13666345bdf7548d61c15bd1de034.jpg" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 9am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/8/gracenote/83ee1c0a472dfeaf92a96a40405b95f3.jpg" />
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 9am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/8/gracenote/83ee1c0a472dfeaf92a96a40405b95f3.jpg" />
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228173000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 11am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/c7fe17b8db2a2c581cf95122bbf20af2.jpg" />
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 11am</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/c7fe17b8db2a2c581cf95122bbf20af2.jpg" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="cbs-news-chicago">
+    <title lang="en">Latest Chicago News &amp; Headlines</title>
+    <desc lang="en">Top stories in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/9dd19f6ba60aa5699ee7f0574463b3ae.jpg" />
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 4pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/6f400055a2a58c24779e6d3fd77514d3.jpg" />
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 5pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/eb02392176437eb72006f15e72c468ff.jpg" />
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="cbs-news-chicago">
+    <title lang="en">CBS News Chicago 5pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/eb02392176437eb72006f15e72c468ff.jpg" />
   </programme>
   <programme start="20261226235053 +0000" stop="20261227001501 +0000" channel="celebrity-name-game">
     <title lang="en">Celebrity Name Game</title>
@@ -122808,6 +123087,198 @@
     <desc lang="en">A scientist is found stabbed to death just feet away from her coworkers.</desc>
     <icon src="https://image.tmdb.org/t/p/original/nevrznuS0mEar3ObuvQi6qtIaqC.jpg" />
   </programme>
+  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Evening</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Evening_vertical.jpg" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="local-now-chicago">
+    <title lang="en">Tonight's Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TonightsTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Tonight</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Tonight_vertical.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now AM</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="local-now-chicago">
+    <title lang="en">Wake Up with Local Now</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_WakeUpWithLocalNow_vertical.jpg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now AM</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Midday</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Midday_vertical.jpg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Evening</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Evening_vertical.jpg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="local-now-chicago">
+    <title lang="en">Tonight's Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TonightsTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Tonight</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Tonight_vertical.jpg" />
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now AM</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="local-now-chicago">
+    <title lang="en">Wake Up with Local Now</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_WakeUpWithLocalNow_vertical.jpg" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now AM</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_AM_vertical.jpg" />
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now Midday</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_Midday_vertical.jpg" />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="local-now-chicago">
+    <title lang="en">Your News &amp; Weather</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_YourNewsWeather_vertical.jpg" />
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="local-now-chicago">
+    <title lang="en">Local Now News</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_News_vertical.jpg" />
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="local-now-chicago">
+    <title lang="en">Today’s Top Stories</title>
+    <icon src="https://provider-static.plex.tv/epg/local-now-program-images/vertical/LN_TodaysTopStories_vertical.jpg" />
+  </programme>
   <programme start="20261226233800 +0000" stop="20261227001200 +0000" channel="locked-on-college-sports">
     <title lang="en">Locked On Big 10</title>
     <sub-title lang="en">Episode 1</sub-title>
@@ -145614,6 +146085,396 @@
     <desc lang="en">Como Depredadores Ápice, los Dingos juegan un papel que está amenazado por especies no nativas.</desc>
     <icon src="https://d326zal162nowe.cloudfront.net/Images/S3/SpanishImages/Series_secretsofwildaustralia_Season_1_16x9_SPA.jpg" />
   </programme>
+  <programme start="20261226233000 +0000" stop="20261227003000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Data Center Next Door</title>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d9587994fcecde01d921651b10260127.jpg" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 Responds: Doctor Deficit</title>
+    <desc lang="en">NBC Chicago examines a doctor deficit in our area and how it's impacting patients.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2c93e96ec8de5934f6a28182694aaebe.jpg" />
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 Responds: Doctor Deficit</title>
+    <desc lang="en">NBC Chicago examines a doctor deficit in our area and how it's impacting patients.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2c93e96ec8de5934f6a28182694aaebe.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">4 More Context</title>
+    <sub-title lang="en">4 More Context: Preserving 100 Years of NBC</sub-title>
+    <desc lang="en">The big stories that are shaping your life can be complicated; Ted Oberg gives you more context.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f773e9db893134b6dbb1f9bc75e66fdd.jpg" />
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227035900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261227035900 +0000" stop="20261227042900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 10PM</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a137024dc11a685c77666ef70b4bed90.jpg" />
+  </programme>
+  <programme start="20261227042900 +0000" stop="20261227050000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Only in Chicago</title>
+    <desc lang="en">NBC Chicago revisits some of Chicago's most memorable moments, events and locations.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/fd0d4d991e49818f61fd08d8f2adb725.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">11PM: NBC 5 Late News</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/de008b4a0500ebdc2f26d862753b5516.jpg" />
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">11:30PM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e5178b1f4371885c26eec328753a4b7c.jpg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">12AM: NBC 5 Late News</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/60915e3e5d6093add7809ba853e39949.jpg" />
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">12:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/6cd75058e9c425c9f57d9d1b8d42e1d8.jpg" />
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">1AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/aa3197e5e2ab13242749ef591f65bc71.jpg" />
+  </programme>
+  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">1:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d5ec5af261e57143198bf96d7efa22aa.jpg" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">2AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2a9e9d224039f23d5cbed24affaa973b.jpg" />
+  </programme>
+  <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">2:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/cd3d4f44e01bc9c0e32add94c525cae6.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">3AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/fe03bba58d4327a761d2261d99dbac10.jpg" />
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">3:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/da730217839c058ce005f2a9ef825211.jpg" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">4AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/7/gracenote/7b98cad2f3a7871a69bd1911d2f46f43.jpg" />
+  </programme>
+  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">4:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2962822b9094b1592b7bc56e22899273.jpg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227115800 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 5AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/1e16eb10f6021e10567711b2b2236340.jpg" />
+  </programme>
+  <programme start="20261227115800 +0000" stop="20261227125800 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 6AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/10aa791d90a3cd218ba6092c50d4b5e1.jpg" />
+  </programme>
+  <programme start="20261227125800 +0000" stop="20261227140000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">7AM: NBC 5 News Today</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/baaeb9a1593a7d647e88426088d5eafb.jpg" />
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 8AM</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/3/gracenote/36bb8a6379c55d92d20880c9a27f6d27.jpg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">9AM: NBC 5 News Today</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/199ddc89b618f9f2e0397fc97de103aa.jpg" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227173000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">10:30am: NBC 5 News Today</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/4/gracenote/4c6c36c143df66d2591525489bf532de.jpg" />
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227183000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">11:30AM: NBC 5 News Today</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/c911c184c8719c1c1a9378d5c3e1f1fe.jpg" />
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227194500 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Happy to Report</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e99798a40be8e2252bc684ca884782e9.jpg" />
+  </programme>
+  <programme start="20261227194500 +0000" stop="20261227200000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Flying a DIY Plane</title>
+    <desc lang="en">NBC Chicago's Stefan Holt looks at an iconic open-air DIY plane and how it inspired generations of pilots.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/cde5a92b11463710b4fcb0440b2ed364.jpg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Data Center Next Door</title>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d9587994fcecde01d921651b10260127.jpg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Pope Leo XIV in Latin America</title>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/287475854670ada44cd4f0fffc3d928a.jpg" />
+  </programme>
+  <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 Responds: Doctor Deficit</title>
+    <desc lang="en">NBC Chicago examines a doctor deficit in our area and how it's impacting patients.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2c93e96ec8de5934f6a28182694aaebe.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">4 More Context</title>
+    <sub-title lang="en">4 More Context: Preserving 100 Years of NBC</sub-title>
+    <desc lang="en">The big stories that are shaping your life can be complicated; Ted Oberg gives you more context.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f773e9db893134b6dbb1f9bc75e66fdd.jpg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Christmas in Bronzeville</title>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/014e718b1b6f73f1b2b0af8567ed9f70.jpg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 Responds: Doctor Deficit</title>
+    <desc lang="en">NBC Chicago examines a doctor deficit in our area and how it's impacting patients.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2c93e96ec8de5934f6a28182694aaebe.jpg" />
+  </programme>
+  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228031500 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Happy to Report</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e99798a40be8e2252bc684ca884782e9.jpg" />
+  </programme>
+  <programme start="20261228031500 +0000" stop="20261228033000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Flying a DIY Plane</title>
+    <desc lang="en">NBC Chicago's Stefan Holt looks at an iconic open-air DIY plane and how it inspired generations of pilots.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/cde5a92b11463710b4fcb0440b2ed364.jpg" />
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228043000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Data Center Next Door</title>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d9587994fcecde01d921651b10260127.jpg" />
+  </programme>
+  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Pope Leo XIV in Latin America</title>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/287475854670ada44cd4f0fffc3d928a.jpg" />
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Christmas in Bronzeville</title>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/014e718b1b6f73f1b2b0af8567ed9f70.jpg" />
+  </programme>
+  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Open House Chicago</title>
+    <desc lang="en">Exploring Chicago's architectural heritage, modern design and notable interiors hidden behind the city's grand doors.</desc>
+    <icon src="https://metadata-static.plex.tv/0/gracenote/018e44acb5eaf465b0be361a88cc2697.jpg" />
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">4 More Context</title>
+    <sub-title lang="en">4 More Context: Preserving 100 Years of NBC</sub-title>
+    <desc lang="en">The big stories that are shaping your life can be complicated; Ted Oberg gives you more context.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f773e9db893134b6dbb1f9bc75e66fdd.jpg" />
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Data Center Next Door</title>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d9587994fcecde01d921651b10260127.jpg" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Meet the Millers: Chicago's First Family of Weather</title>
+    <desc lang="en">A day in the lives of Brant Miller and his son Joey, the only father-son meteorologist team in Chicago.</desc>
+    <icon src="https://metadata-static.plex.tv/5/gracenote/5680e1be856efd02175c09bc9dbc69c4.jpg" />
+  </programme>
+  <programme start="20261228093000 +0000" stop="20261228095800 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 Responds: Doctor Deficit</title>
+    <desc lang="en">NBC Chicago examines a doctor deficit in our area and how it's impacting patients.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2c93e96ec8de5934f6a28182694aaebe.jpg" />
+  </programme>
+  <programme start="20261228095800 +0000" stop="20261228102900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 4AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/cd98825f21fde934b09972b3bce4b844.jpg" />
+  </programme>
+  <programme start="20261228102900 +0000" stop="20261228110000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 4AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/c/gracenote/cd98825f21fde934b09972b3bce4b844.jpg" />
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228115900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 5AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/1e16eb10f6021e10567711b2b2236340.jpg" />
+  </programme>
+  <programme start="20261228115900 +0000" stop="20261228130000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 6AM</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/10aa791d90a3cd218ba6092c50d4b5e1.jpg" />
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228130200 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 7AM</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f2d3ebe7c56a2d75c673408455572d17.jpg" />
+  </programme>
+  <programme start="20261228130200 +0000" stop="20261228140000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 7AM</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/f2d3ebe7c56a2d75c673408455572d17.jpg" />
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">8AM: NBC 5 News Today</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e7dfef4d6e58cbdce7a28dca2f17903c.jpg" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">8AM: NBC 5 News Today</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e7dfef4d6e58cbdce7a28dca2f17903c.jpg" />
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">10AM: NBC 5 News Today</title>
+    <desc lang="en">The latest local news, weather AND investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/b42c1eb379f2845824ba6208dcbcfa10.jpg" />
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 11AM</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/19e2b4045e66cc766ad99881219d996b.jpg" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: Chicago Today</title>
+    <desc lang="en">Explore the hottest things to do around Chicago and its suburbs.</desc>
+    <icon src="https://metadata-static.plex.tv/f/gracenote/fff6da4dabd2aaa811dc62fa74368a65.jpg" />
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Hollywood Reeltime</title>
+    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens; blending the speed and energy of social media, with a daily 30-minute broadcast, it delivers breaking stories, exclusive interviews and viral moments.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be834933ec290a594f1aef2d2df90652.jpg" />
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">1PM: NBC 5 News Midday</title>
+    <desc lang="en">Today's top local stories, interviews and Chicago's most accurate forecast.</desc>
+    <icon src="https://metadata-static.plex.tv/5/gracenote/51eff80a848cf2d26b4a8a1216d5018e.jpg" />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">2PM: NBC 5 News Midday</title>
+    <desc lang="en">Today's top local stories, interviews and Chicago's most accurate forecast.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/235762771d1f2dd8810a7e5f72e753cd.jpg" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228215900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">3PM: NBC 5 News Midday</title>
+    <desc lang="en">Today's top local stories, interviews and Chicago's most accurate forecast.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/12eae97db6c6786aa84b72e2159e1d85.jpg" />
+  </programme>
+  <programme start="20261228215900 +0000" stop="20261228225800 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 4pm</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e6876a1bbf941f46492e33704a2c0a89.jpg" />
+  </programme>
+  <programme start="20261228225800 +0000" stop="20261228233000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 5PM</title>
+    <desc lang="en">The latest local news, weather &amp; investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/7/gracenote/7a0853828fdd3e2a92575743da7d00ae.jpg" />
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261228235900 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">NBC 5 News @ 4PM</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/1b85c5235415ed684926583ee652660b.jpg" />
+  </programme>
+  <programme start="20261228235900 +0000" stop="20261229003000 +0000" channel="nbc-5-chicago-news">
+    <title lang="en">Live: NBC 5 News @ 6PM</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+    <icon src="https://metadata-static.plex.tv/7/gracenote/7835804f669f0f6ada5cad83ab4ad708.jpg" />
+  </programme>
   <programme start="20261227000000 +0000" stop="20261227020000 +0000" channel="nbc-news-now">
     <title lang="en">Dateline NBC</title>
     <sub-title lang="en">The Betrayal of Sarah Stern</sub-title>
@@ -147974,41 +148835,52 @@
     <desc lang="en">Get NFL score updates, highlights, news and more from Saturday Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/1/gracenote/149d28c4607ccf3902f981233aca3f39.jpg" />
   </programme>
-  <programme start="20261227042900 +0000" stop="20261227061700 +0000" channel="nfl-channel">
+  <programme start="20261227043000 +0000" stop="20261227061800 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Recaps</title>
     <sub-title lang="en">Week 16</sub-title>
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/2/gracenote/2e5d66ee22862aff11c7eff8423b0217.jpg" />
   </programme>
-  <programme start="20261227061700 +0000" stop="20261227081700 +0000" channel="nfl-channel">
+  <programme start="20261227061800 +0000" stop="20261227080400 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Previews</title>
     <sub-title lang="en">Week 16</sub-title>
     <desc lang="en">This weekly series breaks down what you need to know for every NFL matchup ahead of Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/b/gracenote/b2d09c9cc414e9b0a799a977e8d42bf1.jpg" />
   </programme>
-  <programme start="20261227081700 +0000" stop="20261227110800 +0000" channel="nfl-channel">
+  <programme start="20261227080400 +0000" stop="20261227082900 +0000" channel="nfl-channel">
+    <title lang="en">NFL Throwback</title>
+    <sub-title lang="en">The Last Time Every Team Won Its Division</sub-title>
+    <desc lang="en">Find out the last time each team captured its coveted division crown.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2cb10a4fcfe552dc85b754cfe44370a8.jpg" />
+  </programme>
+  <programme start="20261227082900 +0000" stop="20261227112000 +0000" channel="nfl-channel">
     <title lang="en">NFL Game Re-Airs</title>
     <sub-title lang="en">2013: Lions vs. Eagles, Week 14</sub-title>
     <desc lang="en">LeSean McCoy rushed for a franchise-best 217 yards, including touchdowns of 57 and 40 yards, and the Philadelphia Eagles overcame two TD returns by Jeremy Ross to beat the Detroit Lions 34-20 in blizzard conditions Sunday.</desc>
     <icon src="https://metadata-static.plex.tv/3/gracenote/3e780ef62d5b3474a4ad489aa1121261.jpg" />
   </programme>
-  <programme start="20261227110800 +0000" stop="20261227112900 +0000" channel="nfl-channel">
-    <title lang="en">NFL Throwback</title>
-    <sub-title lang="en">Leon Lett's Thanksgiving Blunder</sub-title>
-    <desc lang="en">The Miami Dolphins face the Dallas Cowboys on Thanksgiving Day 1993 in a snow-covered Texas Stadium.</desc>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/2cb10a4fcfe552dc85b754cfe44370a8.jpg" />
-  </programme>
-  <programme start="20261227112900 +0000" stop="20261227132900 +0000" channel="nfl-channel">
+  <programme start="20261227112000 +0000" stop="20261227132600 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Recaps</title>
     <sub-title lang="en">Week 16</sub-title>
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/2/gracenote/2e5d66ee22862aff11c7eff8423b0217.jpg" />
   </programme>
-  <programme start="20261227132900 +0000" stop="20261227175900 +0000" channel="nfl-channel">
+  <programme start="20261227132600 +0000" stop="20261227144300 +0000" channel="nfl-channel">
+    <title lang="en">NFL Throwback</title>
+    <sub-title lang="en">60 Minutes of Snow Highlights</sub-title>
+    <desc lang="en">Watch sixty minutes of highlights from the NFL's best snow games.</desc>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2cb10a4fcfe552dc85b754cfe44370a8.jpg" />
+  </programme>
+  <programme start="20261227144300 +0000" stop="20261227162900 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Previews</title>
     <sub-title lang="en">Week 16</sub-title>
     <desc lang="en">This weekly series breaks down what you need to know for every NFL matchup ahead of Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/b/gracenote/b2d09c9cc414e9b0a799a977e8d42bf1.jpg" />
+  </programme>
+  <programme start="20261227162900 +0000" stop="20261227175900 +0000" channel="nfl-channel">
+    <title lang="en">NFL GameDay Preview</title>
+    <desc lang="en">Mike Yam and rotating analysts preview every game live ahead of Week 16 with expert analysis, game picks, key storylines and the latest updates from around the league during the 2026 NFL season.</desc>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/bf87fec73020e088f58edde158108774.jpg" />
   </programme>
   <programme start="20261227175900 +0000" stop="20261228015900 +0000" channel="nfl-channel">
     <title lang="en">NFL GameCenter Live</title>
@@ -148032,18 +148904,18 @@
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/2/gracenote/2e5d66ee22862aff11c7eff8423b0217.jpg" />
   </programme>
-  <programme start="20261228123500 +0000" stop="20261228170500 +0000" channel="nfl-channel">
+  <programme start="20261228123500 +0000" stop="20261228170600 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Previews</title>
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/b/gracenote/b2d09c9cc414e9b0a799a977e8d42bf1.jpg" />
   </programme>
-  <programme start="20261228170500 +0000" stop="20261228175900 +0000" channel="nfl-channel">
+  <programme start="20261228170600 +0000" stop="20261228180000 +0000" channel="nfl-channel">
     <title lang="en">Weekly Game Recaps</title>
     <sub-title lang="en">Week 16</sub-title>
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 16 of the 2026 NFL season.</desc>
     <icon src="https://metadata-static.plex.tv/2/gracenote/2e5d66ee22862aff11c7eff8423b0217.jpg" />
   </programme>
-  <programme start="20261228175900 +0000" stop="20261228210800 +0000" channel="nfl-channel">
+  <programme start="20261228180000 +0000" stop="20261228210800 +0000" channel="nfl-channel">
     <title lang="en">NFL Game Re-Airs</title>
     <sub-title lang="en">2025: Giants vs. Lions -- Week 12</sub-title>
     <desc lang="en">The Detroit Lions escape an all-time Jameis Winston performance as they rally to a 34-27 overtime victory over the Giants behind Jahmyr Gibbs' three touchdown game.</desc>
@@ -222611,6 +223483,464 @@
     <title lang="en">Tupac: Live at House of Blues</title>
     <desc lang="en">This film captures Tupac's raw excitement live at House of Blues. Expect strong opinions and Snoop discussing various topics.</desc>
     <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/57657-59705/119195380-Amazon-Poster_v1.jpeg" />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">On The Job</title>
+    <sub-title lang="en">On The Job: Brendan Dances Down the Yellow Brick Road</sub-title>
+    <desc lang="en">Brendan wields the baton leading the orchestra, achieves his dream of performing with a cast of Queens, and serves up das boot with German local legends.</desc>
+    <icon src="https://images.frequency.com/video/1daory7y4g5h419pbpawxq7tg/w1920_h1080/1daory7y4g5h419pbpawxq7tg.jpg" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Local Love</title>
+    <sub-title lang="en">Local Love: Game-Loving Gal Pursues a Worthy Competitor</sub-title>
+    <desc lang="en">Sam from Salem is ready to fall under someone's spell. Which bachelor will charm his way into her heart?</desc>
+    <icon src="https://images.frequency.com/video/1qx7f2ssmwp8618utvs1m4dxd/w1920_h1080/1qx7f2ssmwp8618utvs1m4dxd.jpg" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">The Roller Coaster Wars That Birthed a Beast</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">In 2006, two dozen roller coaster riders landed in the hospital after a freak malfunction in Ohio. This is the story of Kings Island: how its thrilling – and sometimes nail-biting – history spawned one of America’s greatest amusement parks.</desc>
+    <icon src="https://images.frequency.com/video/zr1p1ukaok8217ge5m8ry18v6/w1920_h1080/zr1p1ukaok8217ge5m8ry18v6.jpg" />
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Project Pitch It</title>
+    <sub-title lang="en">Project Pitch It: Visorix, Equability, GRiT Relational Intelligence</sub-title>
+    <desc lang="en">Local entrepreneurs make a pitch to business moguls to help grow, expand or improve their business. 3 entrepreneurs compete for prize money, mentorship and business planning from a panel of local business leaders.</desc>
+    <icon src="https://images.frequency.com/video/7455655207837515282/solid/rectangle/w1280_h720/162hx4gngxlz112lnfbcmxl9se.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Boston Rob Does Beantown</title>
+    <sub-title lang="en">Boston Rob Does Beantown &amp; Beyond: Inner Warrior</sub-title>
+    <desc lang="en">From fencing, to ninja warrior training, to boxing and Tai Chi, Rob discovers an inner strength he never knew he had…while getting kicked in the keister.</desc>
+    <icon src="https://images.frequency.com/video/dnx3bmodq5ke1luptuo19tuig/w1920_h1080/dnx3bmodq5ke1luptuo19tuig.jpg" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Show Me Milwaukee : Filipino Food, Funky Fresh Rolls and Mad Scientist Cocktails</sub-title>
+    <desc lang="en">Filipino food entrepreneur, Alexa Alfaro shows Greg around Milwaukee as they gather people for a special Kamayan dinner. Greg learns family cooking secrets, explores the Sherman Phoenix, becomes a train conductor and learns to drive a food truck.</desc>
+    <icon src="https://images.frequency.com/video/5ytv5ifso3ez13fbmoy7ogweb/w1920_h1080/5ytv5ifso3ez13fbmoy7ogweb.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">WISN 12 News at 6 p.m.</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Get Milwaukee news and weather from WISN 12 News.</desc>
+    <icon src="https://images.frequency.com/video/7542757340971199337/solid/rectangle/w1280_h720/1tinmuy1hxc221j3i9926hy5c2.jpg" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Heroes On Call</title>
+    <sub-title lang="en">Heroes On Call: The Forgotten Story of America's First Paramedics</sub-title>
+    <desc lang="en">In the 1960s, Americans were dying at shocking rates due to inadequate emergency care. Enter Freedom House Ambulance Service: the first paramedics unit in the U.S., run and staffed by Black men and women. This is the origin story of EMS.</desc>
+    <icon src="https://images.frequency.com/video/7292301862973503453/solid/rectangle/w1920_h1080/184tg0v0mbxj91uzd9996sqfle.jpg" />
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Lost Innocence: The Tragedy of Harmony Montgomery</title>
+    <desc lang="en">A police investigation into a missing seven-year-old girl in Manchester, New Hampshire reveals harrowing details that shock the state. But even more disturbing is the discovery that the tragic outcome could have been avoided.</desc>
+    <icon src="https://images.frequency.com/video/8emjszy9ug7v15cijuxlfwpo1/w1920_h1080/8emjszy9ug7v15cijuxlfwpo1.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">WISN NEWS 12 SAT 10-</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Get Milwaukee news and weather from WISN 12 News.</desc>
+    <icon src="https://images.frequency.com/video/7542810479700194709/solid/rectangle/w1280_h720/1es14t97184jm1cct6lbfnazc7.jpg" />
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Chaos &amp; Kindness</title>
+    <sub-title lang="en">Chaos &amp; Kindness: Impromptu Acts of Kindness Bring Joy To A Kansas Woman on Hard Times</sub-title>
+    <desc lang="en">Acts of kindess don't always have to be big gestures! Sometimes a favor to a stranger, or a day spent with a friend can make all the difference, as Justin and Ryan learn on the road in Kansas.</desc>
+    <icon src="https://images.frequency.com/video/il452h7i3avj1ljf17xw319yp/w1920_h1080/il452h7i3avj1ljf17xw319yp.jpg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: The Oklahoma Girl Scout Murders</sub-title>
+    <desc lang="en">As Girl Scouts at Camp Scott settle into their tents one evening, eerie footsteps and distant cries haunt the campers throughout the night. The unsettling sounds turn out to be the echos one of the largest murder investigations in Oklahoma's history.</desc>
+    <icon src="https://images.frequency.com/video/nfs2nd91ljkt1vl1d6xdvzp71/w1920_h1080/nfs2nd91ljkt1vl1d6xdvzp71.jpg" />
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Maddy &amp; Dixie Take Sactown</title>
+    <sub-title lang="en">Maddy &amp; Dixie Take Sactown: Create &amp; Innovate</sub-title>
+    <desc lang="en">Maddy &amp; Dixie seek out Sacramento locals who are trend setting and pushing the limits in the original &amp; inventive ways they do business.</desc>
+    <icon src="https://images.frequency.com/video/1aiw59dkb9qbp1w3j64tuva3v/w1920_h1080/1aiw59dkb9qbp1w3j64tuva3v.jpg" />
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Absolutely Albuquerque</title>
+    <sub-title lang="en">Absolutely Albuquerque: Foraging for Flavor</sub-title>
+    <desc lang="en">With award-winning Chef Marie Yniguez, Amanda forages for wild ingredients along the Rio Grande, makes paletas—Mexican popsicles— from scratch, and enters a high pressure cooking competition.</desc>
+    <icon src="https://images.frequency.com/video/7336808618848378800/solid/rectangle/w1920_h1080/1ubpq4fl1vw2t183jhs8rdxe2x.jpg" />
+  </programme>
+  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Local Love</title>
+    <sub-title lang="en">Local Love: Avoiding The Strike Zone</sub-title>
+    <desc lang="en">Ashley is young, fun and single in Louisville, but can’t seem to find the right guy – yet.  Enter three local singles to show her the town with a trip to the batting cages, a game of tennis and a lesson in blowing glass.</desc>
+    <icon src="https://images.frequency.com/video/1kg5lh92w4vwp14fixwdsei0r/w1920_h1080/1kg5lh92w4vwp14fixwdsei0r.jpg" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Blind Kitchen</title>
+    <sub-title lang="en">Blind Kitchen: Re-creating Black Garlic Porkchop vs. Pork Belly Leeks Three Ways</sub-title>
+    <desc lang="en">In this battle, it’s a sizzling pork showdown. Chef Travis Chasteen of RusTeak in Thornton Park faces off with Chef John Collazo of Bad A's Sandwiches in the Milk District. It’s Pork Belly vs. Tomahawk on this episode of Blind Kitchen.</desc>
+    <icon src="https://images.frequency.com/video/iruvwgoggmdq1qgybzbjmn2bz/w1280_h720/iruvwgoggmdq1qgybzbjmn2bz.jpg" />
+  </programme>
+  <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Eat Play Stay</title>
+    <sub-title lang="en">Eat Play Stay: Give Into Temptation In Cape Cod, MA</sub-title>
+    <desc lang="en">Let a naughty mermaid be your guide to a finger-licking, dune-humping, lobster-rolling, ghost-hunting good time in this charming and historic seaside community. This is The Cape.</desc>
+    <icon src="https://images.frequency.com/video/1prb67h2hw7zy1h7yqbk719j7/w1920_h1080/1prb67h2hw7zy1h7yqbk719j7.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Chaos &amp; Kindness</title>
+    <sub-title lang="en">Chaos &amp; Kindness : Fulfilling Prom Dreams and Crowning a King and Queen</sub-title>
+    <desc lang="en">Ryan and Justin make dreams come true when they throw a second chance prom for the community. Ryan surprises a longtime friend with a promposal, and makes Jimmy Luv a King.</desc>
+    <icon src="https://images.frequency.com/video/1dj2fgtvzl5cn1bchuyj7zazi/w1280_h720/1dj2fgtvzl5cn1bchuyj7zazi.jpg" />
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Finding Adventure</title>
+    <sub-title lang="en">Finding Adventure: Mom Daughter Duo Drop Into the Wild</sub-title>
+    <desc lang="en">The mother-daughter dynamic duo of Cher and Sabria Delaine are best friends and do almost everything together except get out into nature. So Kinga meets up with ladies to mix things up and try to blend Cher’s island life with some southern comfort.</desc>
+    <icon src="https://images.frequency.com/video/1bkwd8fb3d7kx11e9lbatyblb/w1920_h1080/1bkwd8fb3d7kx11e9lbatyblb.jpg" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Show Me Milwaukee: Making Music and Beekeeping with a Rock Legend</sub-title>
+    <desc lang="en">Violent Femmes drummer, John Sparrow, takes Greg on a music filled day in Milwaukee.  They try beekeeping at an unlikely location, collaborate during a recording session and visit a historic music venue hosting its first show in over 40 years.</desc>
+    <icon src="https://images.frequency.com/video/1jbg1s8vqso51myxjbbh5g2e1/w1280_h720/1jbg1s8vqso51myxjbbh5g2e1.jpg" />
+  </programme>
+  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Stitch</title>
+    <sub-title lang="en">Stitch: Love Stories</sub-title>
+    <desc lang="en">Love is all around us when you take the time to look. Whether it’s a couple still falling in love, or a community organizer making sure every child has a birthday party, there are heartwarming stories all across this country.</desc>
+    <icon src="https://images.frequency.com/video/wexldkngz31n1x32z23cqa2kk/w1920_h1080/wexldkngz31n1x32z23cqa2kk.jpg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">LIVE: WISN 12 News</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The latest news, weather, and sports from the WISN 12 News team.</desc>
+    <icon src="https://images.frequency.com/linear_livestream/168052/solid/rectangle/original_13foyzv911oez1jn3zepawezzs.jpg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Project Pitch It</title>
+    <sub-title lang="en">Project Pitch It: Balanced Breed, Captain Quesadilla Co., Moda Head Wraps</sub-title>
+    <desc lang="en">Local entrepreneurs make a pitch to business moguls to help grow, expand or improve their business. 3 entrepreneurs compete for prize money, mentorship and business planning from a panel of local business leaders.</desc>
+    <icon src="https://images.frequency.com/video/7462169094766273546/solid/rectangle/w1280_h720/1sk6ezk5j77rs13critfhq6k1d.jpg" />
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Americas Most Delish</title>
+    <sub-title lang="en">America's Most Delish Midwest: 10 Unexpected Eats with Midwest Flair</sub-title>
+    <desc lang="en">Uncover the Midwest's unexpected. From quirky to inventive flavor mash-ups like the bulgogi burger to the questionable sour cream &amp; raisin pie, see how the area crafts some interesting but delightful culinary concoctions.</desc>
+    <icon src="https://images.frequency.com/video/inwp3p47xplh1bn4v46qrj06u/w1920_h1080/inwp3p47xplh1bn4v46qrj06u.jpg" />
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">LIVE: WISN 12 News</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The latest news, weather, and sports from the WISN 12 News team.</desc>
+    <icon src="https://images.frequency.com/linear_livestream/168052/solid/rectangle/original_13foyzv911oez1jn3zepawezzs.jpg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Always Remember Your Name</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A documentary of mistaken identity, hope, love, and the power of story by two Holocaust survivors.</desc>
+    <icon src="https://images.frequency.com/video/c0nggbfa3tac1tcdqem4077ss/w1920_h1080/c0nggbfa3tac1tcdqem4077ss.jpg" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Game Gone Wild: The Socker Slam Story</title>
+    <desc lang="en">A stranger than fiction documentary that chronicles a semi-scripted extreme sporting league that premiered in 2000. Socker Slam took elements of wrestling, rugby and “butts up” shenanigans and body slammed them into a soccer drama.</desc>
+    <icon src="https://images.frequency.com/video/ggkpkpff55rj17hbsqtab7uvi/w1920_h1080/ggkpkpff55rj17hbsqtab7uvi.jpg" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227173000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: Anguish in Anderson</sub-title>
+    <desc lang="en">After a South Carolina couple vanishes, social media posts begin cropping up claiming the pair is fine and eloped. But their loved ones are convinced they're not the ones who penned the posts, and the truth is more shocking than anyone imagined.</desc>
+    <icon src="https://images.frequency.com/video/wtn8cswquh0y1pfc3pcdqm61l/w1920_h1080/wtn8cswquh0y1pfc3pcdqm61l.jpg" />
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227180000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Show Me Milwaukee: Champions of the City</sub-title>
+    <desc lang="en">USA boxing champion and CEO of Milwaukee LSS Hector Colon brings Greg to meet locals who are championing their city.  Greg steps in the boxing ring with Hector, learns the history of Milwaukee-style pizza, and experiences the growing Puerto Rican culture.</desc>
+    <icon src="https://images.frequency.com/video/13ifiyru51nd719b0mqjddyjx/w1920_h1080/13ifiyru51nd719b0mqjddyjx.jpg" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Eat Play Stay</title>
+    <sub-title lang="en">Eat Play Stay: Embrace Your Wild Side in Omaha, NE</sub-title>
+    <desc lang="en">Dine alongside raccoons, feed your soul with road trip worthy comfort food, and see the art on the walls change as you sip a boozy milkshake. Then, zip and climb amongst the trees, and get "maaad" fit with a new goat-curls fitness routine.</desc>
+    <icon src="https://images.frequency.com/video/3hd4kto1ydwi1g9cz26rulx8f/w1920_h1080/3hd4kto1ydwi1g9cz26rulx8f.jpg" />
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Wait, What Happened?</title>
+    <sub-title lang="en">Wait, What Happened?: Animals Gone Wild</sub-title>
+    <desc lang="en">Frank Nicotero asks contestants about real news stories with unreal outcomes to see if they can win cash. In "Animals Gone Wild," locals learn about a lobster diver in a shocking predicament, creatures cruising in cars and a bull in an odd place.</desc>
+    <icon src="https://images.frequency.com/video/fghyvosfto5p1mmgyrvdm5kpn/w1920_h1080/fghyvosfto5p1mmgyrvdm5kpn.jpg" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Only In</title>
+    <sub-title lang="en">Only In: Running Sausages, Inclusive Marketplace &amp; Bike Haven in Milwaukee, WI</sub-title>
+    <desc lang="en">Where can you find a marketplace about inclusion, kids with special needs inspired by nature, and a hands-on bicycle workshop? The same place with running sausages and the Bronze Fonz.</desc>
+    <icon src="https://images.frequency.com/video/eke12g60zm7f1j5kxd8ntodab/w1280_h720/eke12g60zm7f1j5kxd8ntodab.jpg" />
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Sports Town Stories</title>
+    <sub-title lang="en">Sports Town Stories: 'Boston Strong' Champs Break Barriers</sub-title>
+    <desc lang="en">From a para track and field star, to members of an elite octogenarian rowing team and a once-in-a-generation female quarterback, these groundbreaking athletes are 'Boston Strong.'</desc>
+    <icon src="https://images.frequency.com/video/xp3ktiqur6nt1xuq9dn04moct/w1280_h720/xp3ktiqur6nt1xuq9dn04moct.jpg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Crimes, Cons &amp; Capers</title>
+    <sub-title lang="en">Crimes, Cons and Capers: Huge Evidence Hauls Seen on the Force</sub-title>
+    <desc lang="en">Whether it’s gathering thousands of mysterious, colorful packets stuffed in a store’s ceiling or valuable wildlife slithering to freedom, investigators must be ready to decisively face a range of mammoth tasks in the field.</desc>
+    <icon src="https://images.frequency.com/video/114wm70gktoo91ilsamqijf2j/w1920_h1080/114wm70gktoo91ilsamqijf2j.jpg" />
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">The Freedom Center</title>
+    <desc lang="en">Across centuries of struggle, freedom has carried many meanings, some painful, some powerful. This documentary pulls back the curtain on forgotten stories and surprising truths, leaving one question: what does freedom really look like today, and what might it become tomorrow?</desc>
+    <icon src="https://images.frequency.com/video/7402437603242779712/solid/rectangle/w1280_h720/wey8ibxw4kpc1avaawv1euh5y.jpg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Boston Rob Does Beantown</title>
+    <sub-title lang="en">Boston Rob Does Beantown &amp; Beyond: Falling in Love</sub-title>
+    <desc lang="en">Rob savors New England’s changing fall colors and crisp weather with a hot air balloon ride and visit to a lighthouse with killer views.</desc>
+    <icon src="https://images.frequency.com/video/sbt7min8nu91fuuzpjsqymlu/w1920_h1080/sbt7min8nu91fuuzpjsqymlu.jpg" />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Blind Kitchen</title>
+    <sub-title lang="en">Blind Kitchen: Re-Match</sub-title>
+    <desc lang="en">Chef Cristina Quackenbush of Milkfish takes on Chef Jennifer Cole of Laurel Oak in a blindfold battle of international influences! They may not have matched on a dating app, but in the kitchen it’s a match-up for the ages.</desc>
+    <icon src="https://images.frequency.com/video/6pd1ab08lrx21mxpi926g1ir8/w1920_h1080/6pd1ab08lrx21mxpi926g1ir8.jpg" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Local Love</title>
+    <sub-title lang="en">Local Love: A Second Chance At Love</sub-title>
+    <desc lang="en">Divorcee and single mom Kristen, is ready to get back out there and find a romantic connection. She’ll explore a tabletop board game bar, bowl a few games, and throw some axes as she dates around Kansas City.</desc>
+    <icon src="https://images.frequency.com/video/1xh8uu1o0gjdp11kf43ibb514/w1920_h1080/1xh8uu1o0gjdp11kf43ibb514.jpg" />
+  </programme>
+  <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: The Twisted Horror of the Greensburg 6</sub-title>
+    <desc lang="en">After a snowy day in Western Pennsylvania, a horrifying discovery leads investigators down a heartbreaking and twisted path. They'll seek swift justice for an innocent victim deceived.</desc>
+    <icon src="https://images.frequency.com/video/uxk8fuc39za910irph2bu9i16/w1280_h720/uxk8fuc39za910irph2bu9i16.jpg" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Plate It!</title>
+    <sub-title lang="en">Plate It, Pittsburgh!: Comfort Classics</sub-title>
+    <desc lang="en">Loosen that belt. Chefs Mike Barnes and Jackie Page are channeling nostalgia in today's Comfort Classics challenge. Will they remember how grandma used to make it? Or will these be dishes we want to forget?</desc>
+    <icon src="https://images.frequency.com/video/43e8165wpr501rggpp78q923y/w1920_h1080/43e8165wpr501rggpp78q923y.jpg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Finding Adventure</title>
+    <sub-title lang="en">Finding Adventure: Fun Lovin' Love Birds Glide Into Adventure</sub-title>
+    <desc lang="en">Soon-to-be-married  David and Justin both work long hours in education. When the school year is over, they go abroad for adventure. Kinga shows them there is plenty to do in their own backyard in Cincinnati.</desc>
+    <icon src="https://images.frequency.com/video/6a8655ab16v913gzvr907rkxa/w1920_h1080/6a8655ab16v913gzvr907rkxa.jpg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Stitch</title>
+    <sub-title lang="en">Stitch: Fearless Rescues</sub-title>
+    <desc lang="en">From stepping in front of moving traffic to swimming toward a shark attack, these are the stories of those in trouble, and the courageous people and animals who risked everything to help.</desc>
+    <icon src="https://images.frequency.com/video/1gj3030ytvmmb1h49nbhl3rek/w1920_h1080/1gj3030ytvmmb1h49nbhl3rek.jpg" />
+  </programme>
+  <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Lowrider Legacy</title>
+    <sub-title lang="en">Lowrider Legacy: A History of Resistance on Wheels</sub-title>
+    <desc lang="en">Lowrider Legacy follows celebrated lowrider families, scholars, and activists and documents the history of resistance on wheels that has defined lowrider culture.</desc>
+    <icon src="https://images.frequency.com/video/1j8tpj6pon5lm1adwjsohbwkv/w1920_h1080/1j8tpj6pon5lm1adwjsohbwkv.jpg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Show Me Milwaukee: The Sunny Side</sub-title>
+    <desc lang="en">What do mojitos, frozen custard, and volleyball have in common? Award-winning music video director Philly Topczewski shows Greg his favorite Milwaukee eateries and summertime activities.</desc>
+    <icon src="https://images.frequency.com/video/16cowg8r25y001tvi5ww1rcoy/w1920_h1080/16cowg8r25y001tvi5ww1rcoy.jpg" />
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Project Pitch It</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Shuffles episodes of WISN's Project Pitch It</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Eat Play Stay</title>
+    <sub-title lang="en">Eat Play Stay: Nature Calls in Lake Charles, LA</sub-title>
+    <desc lang="en">Bring your best friend along and check into Bohotopia. Then check out Gator Chateau, drink a beer at Crying Eagle, and ditch your inhibitions while devouring adult mac n’ cheese. It all happens in Lake Charles, Louisiana.</desc>
+    <icon src="https://images.frequency.com/video/12ayz1m8fjs251nsfm3w2lpzn/w1920_h1080/12ayz1m8fjs251nsfm3w2lpzn.jpg" />
+  </programme>
+  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Weathering the Storm</title>
+    <sub-title lang="en">Weathering the Storm: Surviving Hurricane Ian</sub-title>
+    <desc lang="en">Hurricane Ian unleashed catastrophic destruction across Southwest Florida, washing entire neighborhoods to sea. As loved ones are separated and communities face unimaginable loss, extraordinary acts of courage emerge in the storm’s aftermath.</desc>
+    <icon src="https://images.frequency.com/video/7465082149252166862/solid/rectangle/w1920_h1080/1e1ndccaycwvx15bfkmkobm3om.jpg" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Weathering the Storm</title>
+    <sub-title lang="en">Weathering the Storm: Family Buried Alive in Deadly Mudslide</sub-title>
+    <desc lang="en">On January 9, 2018, a massive debris flow tore through Montecito, becoming one of California’s deadliest natural disasters. But as families and first responders face unthinkable loss, stories of hope rise to unite this coastal community.</desc>
+    <icon src="https://images.frequency.com/video/7413992781768117310/solid/rectangle/w1280_h720/e33n8sqw9gyp1nmm53et8vjg5.jpg" />
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Blind Kitchen</title>
+    <sub-title lang="en">Blind Kitchen: Re-creating Street Food Salad vs. Meatless Mash-up</sub-title>
+    <desc lang="en">In the battle that could ruin their friendship, Chef Lexi Gawlak of Swine &amp; Sons in Winter Park faces off with Chef Jes Tantalo of Redlight Redlight in Audubon Park. It's a tastebud brawl on this episode of Blind Kitchen.</desc>
+    <icon src="https://images.frequency.com/video/1b4dv8n6ecwte1212y72x4dc9/w1920_h1080/1b4dv8n6ecwte1212y72x4dc9.jpg" />
+  </programme>
+  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Finding Adventure</title>
+    <sub-title lang="en">Finding Adventure: Brains and Beauty Getting Dirty</sub-title>
+    <desc lang="en">Dr. Treva Brown holds a PhD in Chemistry, works for the US Naval Research Laboratory and is a pageant queen. This workaholic PhDiva can’t make time for herself! Kinga wants to take Treva off the runway and into the outdoors.</desc>
+    <icon src="https://images.frequency.com/video/g9isxcjeuj2z1mcngtkel4cjh/w1920_h1080/g9isxcjeuj2z1mcngtkel4cjh.jpg" />
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: A Mother's Nightmare: The Desperate Search for Cupcake</sub-title>
+    <desc lang="en">Three-year-old Kamille McKinney, affectionately known as "Cupcake," is abducted while playing outside a relative's Birmingham home. The ensuing search unifies the city, as residents pray she will be found alive.</desc>
+    <icon src="https://images.frequency.com/video/7241821245536775972/solid/rectangle/w1920_h1080/16vvfwub45cux187jksgpw8fbm.png" />
+  </programme>
+  <programme start="20261228053000 +0000" stop="20261228063000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Fighting for Freedom: The United States v. Hamid Hayat</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">14 years after he was arrested on federal terrorism charges, a Northern California man is freed after his case is overturned.</desc>
+    <icon src="https://images.frequency.com/video/7331732969048081470/solid/rectangle/w1920_h1080/h21ozlsbf6nr19sk2tls8y2ri.jpg" />
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Ed &amp; Day in The 'Burgh</title>
+    <sub-title lang="en">Ed and Day in the ‘Burgh: Kickin' Butt in Larimer</sub-title>
+    <desc lang="en">Ed and Day kick butt, ride dirty, and make artisanal cocktails at Goodlander Cocktail Brewery in the town of Larimer.</desc>
+    <icon src="https://images.frequency.com/video/jo3c71gw05w71p7vamo9hlujb/w1920_h1080/jo3c71gw05w71p7vamo9hlujb.jpg" />
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">The Spark</title>
+    <sub-title lang="en">The Spark: Community Brewmasters</sub-title>
+    <desc lang="en">From home brewing to their rise as one of the most awarded breweries in Greenville, Nicole and Brian Cendrowski’s story is one of trial by fire as they strive to forge a unique, community-driven brewery.</desc>
+    <icon src="https://images.frequency.com/video/15pttb71jomll1nyof23raxbs/w1920_h1080/15pttb71jomll1nyof23raxbs.jpg" />
+  </programme>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Show Me Milwaukee: Surfing Winter Waves with Midwest Islanders</sub-title>
+    <desc lang="en">Recording artist, Corey Pieper celebrates his Hawaiian heritage as he shows Greg the tropical island side of Milwaukee.  Together they take a winter surfing lesson, build a new surfboard, and end the day preparing a traditional Hawaiian meal.</desc>
+    <icon src="https://images.frequency.com/video/dhtowcg68c171s5c5s0w7y6ks/w1280_h720/dhtowcg68c171s5c5s0w7y6ks.jpg" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Weathering the Storm</title>
+    <sub-title lang="en">Weathering the Storm: Surviving Hurricane Ian</sub-title>
+    <desc lang="en">Hurricane Ian unleashed catastrophic destruction across Southwest Florida, washing entire neighborhoods to sea. As loved ones are separated and communities face unimaginable loss, extraordinary acts of courage emerge in the storm’s aftermath.</desc>
+    <icon src="https://images.frequency.com/video/7465082149252166862/solid/rectangle/w1920_h1080/1e1ndccaycwvx15bfkmkobm3om.jpg" />
+  </programme>
+  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Finding Adventure</title>
+    <sub-title lang="en">Finding Adventure: Survivor Reclaims Nature</sub-title>
+    <desc lang="en">Kinga is in Manchester, NH, to meet Matt Krajcik, a 26-year-old curriculum developer who survived a trying childhood. Now he is looking to reconnect to the nature around him that provided respite when he was young.</desc>
+    <icon src="https://images.frequency.com/video/1koyzkqz82a761jn6ukv20g3k/w1920_h1080/1koyzkqz82a761jn6ukv20g3k.jpg" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">What's On The Menu?</title>
+    <sub-title lang="en">What's On The Menu, Baltimore? Hometown Handhelds</sub-title>
+    <desc lang="en">There's nothing like a good sandwich. From smoked salmon, to build-your-own burgers, Baltimore's handhelds game is on point.</desc>
+    <icon src="https://images.frequency.com/video/1vev9xvzai10112p793elrh6t/w1920_h1080/1vev9xvzai10112p793elrh6t.jpg" />
+  </programme>
+  <programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: Unmasking The Golden State Killer</sub-title>
+    <desc lang="en">The Golden State Killer, also known as the East Area Rapist, remained a mystery for years.</desc>
+    <icon src="https://images.frequency.com/video/14snb1dazoypx1g4xbr8nl48x/w1920_h1080/14snb1dazoypx1g4xbr8nl48x.jpg" />
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Americas Most Delish</title>
+    <sub-title lang="en">America's Most Delish Midwest: 10 Sweet Treats to Tickle Your Taste Buds from the Midwest</sub-title>
+    <desc lang="en">Sink your teeth into the Midwest's sweets. From the messy madness of puppy chow to kolaches to the infamous buckeye, enjoy the delicious confections that make the region a haven for dessert lovers.</desc>
+    <icon src="https://images.frequency.com/video/ekda0yyktsa5160s74wicahcs/w1920_h1080/ekda0yyktsa5160s74wicahcs.jpg" />
+  </programme>
+  <programme start="20261228103000 +0000" stop="20261228130000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">LIVE: WISN 12 News</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The latest news, weather, and sports from the WISN 12 News team.</desc>
+    <icon src="https://images.frequency.com/linear_livestream/168052/solid/rectangle/original_13foyzv911oez1jn3zepawezzs.jpg" />
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Searching for Johnny</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">(2022) The disappearance of Johnny Gosch is one of Iowa's longest running, and most notorious mysteries. In 1982, the 12-year-old paperboy in West Des Moines vanished without a trace. Forty years later, KCCI uncovers where the investigation stands.</desc>
+    <icon src="https://images.frequency.com/video/u7vehj1wtmju1po49etmohx68/w1920_h1080/u7vehj1wtmju1po49etmohx68.jpg" />
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">The Middle Child</title>
+    <sub-title lang="en">News 9 True Crime: The Middle Child</sub-title>
+    <desc lang="en">(2022) In the 1980s, a serial killer buried a woman and three girls in the woods of New Hampshire. One of those girls is still unidentified. WMUR joins the investigators who promise they won’t give up until her name is restored.</desc>
+    <icon src="https://images.frequency.com/video/1me1kqnlbn1va1hhrudy72vb8/w1280_h720/1me1kqnlbn1va1hhrudy72vb8.jpg" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">My Perfect Day</title>
+    <sub-title lang="en">My Perfect Day with Woman's Day: Kind-Hearted 10-year-old Gets Showered With Thanks</sub-title>
+    <desc lang="en">Catalina, a 10-year-old community hero with a heart of gold spends her days giving back.  Today, Meaghan surprises Catalina with a day of her own, from Sea adventures to a new set of wheels and more.   It's her time to shine.</desc>
+    <icon src="https://images.frequency.com/video/erzibagl42771lw3i8g0n8048/w1280_h720/erzibagl42771lw3i8g0n8048.jpg" />
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Americas Most Delish</title>
+    <sub-title lang="en">America's Most Delish Midwest: 10 Remix Dishes to Savor from the Midwest</sub-title>
+    <desc lang="en">Discover where classic dishes collide to create delightful flavors. From pizza debates to the Juicy Lucy to a good old-fashioned red beer, see how regional creativity transforms beloved foods into something more.</desc>
+    <icon src="https://images.frequency.com/video/19scbzdcgkzux1otuz3l2bkra/w1920_h1080/19scbzdcgkzux1otuz3l2bkra.jpg" />
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">On The Job</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Orlando expert, Brendan O'Connor, celebrates the people behind the scenes of the businesses that make Orlando a truly unique place. Join him as he rolls up his sleeves and receives hands on training while spending a day with them, On The Job.</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Show Me Milwaukee</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Local radio personality, Greg Adams, wants to shine a light on all parts of his beloved city and prove that Milwaukee has a lot more to offer than people might expect. In each episode, Greg is joined by a notable personality from the community who shows him their favorite spots and the best ways to experience them.</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">LIVE: WISN 12 News</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The latest news, weather, and sports from the WISN 12 News team.</desc>
+    <icon src="https://images.frequency.com/linear_livestream/168052/solid/rectangle/original_13foyzv911oez1jn3zepawezzs.jpg" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Only In</title>
+    <sub-title lang="en">Only In: Running Sausages, Inclusive Marketplace &amp; Bike Haven in Milwaukee, WI</sub-title>
+    <desc lang="en">Where can you find a marketplace about inclusion, kids with special needs inspired by nature, and a hands-on bicycle workshop? The same place with running sausages and the Bronze Fonz.</desc>
+    <icon src="https://images.frequency.com/video/eke12g60zm7f1j5kxd8ntodab/w1280_h720/eke12g60zm7f1j5kxd8ntodab.jpg" />
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228193000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">The Lost Children of Carlisle</title>
+    <desc lang="en">A powerful look at the history of Native American boarding schools as told through the stories of tribal members and their surviving family members, who endured an educational system founded on the concept “Kill the Indian in him, and save the man.”</desc>
+    <icon src="https://images.frequency.com/video/1d1akcuhvwc4o19rkcu6yko10/w1920_h1080/1d1akcuhvwc4o19rkcu6yko10.jpg" />
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Project Pitch It</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Shuffles episodes of WISN's Project Pitch It</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Maker Nation</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Maker Nation</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">One Pill Can Kill</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Told through the voices of grieving parents, this documentary follows the real and lasting impact of the fentanyl crisis. Capturing the aftermath of sudden loss, the search for answers, and the transformation of grief into public advocacy.</desc>
+    <icon src="https://images.frequency.com/video/7348437351842598111/solid/rectangle/w1920_h1080/9tot55lx237t1wyb6tb90xtzb.jpg" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">A true crime series telling the story of unfathomable crimes that have rocked American communities leaving them forever changed.</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Chaos &amp; Kindness</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">Join New Hampshire-based band Recycled Percussion as they perform acts of kindness in their community, and across the country. In each episode, you'll witness the great lengths and hilarious things they're willing to do in the name of kindness.</desc>
+    <icon src="https://images.frequency.com/linear_channel/106/solid/rectangle/original.jpg" />
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228233000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">LIVE: WISN 12 News</title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="en">The latest news, weather, and sports from the WISN 12 News team.</desc>
+    <icon src="https://images.frequency.com/linear_livestream/168052/solid/rectangle/original_13foyzv911oez1jn3zepawezzs.jpg" />
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="very-milwaukee-by-wisn-12">
+    <title lang="en">Hometown Tragedy</title>
+    <sub-title lang="en">Hometown Tragedy: The Toy Box Killer</sub-title>
+    <desc lang="en">One evening in 1999, Cythnia Jaramillo shows up at a home wearing nothing but a dog collar. She had been tortured and sexually assaulted for days. Her escape leads investigators to discover a gruesome string of kidnappings and murders.</desc>
+    <icon src="https://images.frequency.com/video/12bdiinml02hp1d2e792f958p/w1920_h1080/12bdiinml02hp1d2e792f958p.jpg" />
   </programme>
   <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="vice-2">
     <title lang="en">VICE</title>
